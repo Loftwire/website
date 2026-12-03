@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loftwire · Feedback instrumentation for AI product teams</title>
+<meta name="description" content="Loftwire captures the first impression of every release, then listens again after each fix. Testers record their screen and voice, and every recording becomes timestamped findings for your team and your coding agent.">
+<link rel="canonical" href="https://loftwire.dev/">
+<meta name="theme-color" content="#0A1520">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://loftwire.dev/">
+<meta property="og:title" content="Loftwire">
+<meta property="og:description" content="Clear signal as you build.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0}
+a{color:#0A1520}a:hover{opacity:0.8}
+</style>
+</head>
+<body>
+<div style="background-color: #FFFFFF; color: #0A1520; font-family: 'Space Grotesk', system-ui, sans-serif; min-height: 100vh">
+
+<header style="background: #0A1520; color: #EEF2F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #EEF2F6"><svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true"><path d="M44.5 7.8 L6 19 L6 81 L44.5 92.2 Z" fill="#EEF2F6"></path><path d="M55.5 7.8 L94 19 L94 81 L55.5 92.2 Z" fill="#EEF2F6"></path></svg><span style="font-size: 21px; font-weight: 600; letter-spacing: -0.03em">Loftwire</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><a href="#how" style="color: #C2CBD6; text-decoration: none">How it works</a><a href="#agents" style="color: #C2CBD6; text-decoration: none">For agents</a><a href="#story" style="color: #C2CBD6; text-decoration: none">The name</a><a href="mailto:hello@loftwire.dev" style="color: #0A1520; text-decoration: none; background: #EEF2F6; padding: 11px 16px; border-radius: 2px; font-weight: 600">Get in touch</a></nav>
+</div>
+</header>
+
+<div style="background-color: #FFFFFF; background-image: linear-gradient(#F0F2F5 1px, transparent 1px), linear-gradient(90deg, #F0F2F5 1px, transparent 1px); background-size: 40px 40px; border-bottom: 1px solid #E6EAEF"><section id="top" style="max-width: 1200px; margin: 0 auto; padding: 120px 24px 128px; display: flex; flex-wrap: wrap; align-items: center; gap: 72px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #566375">Feedback instrumentation for AI product teams</p>
+<h1 style="margin: 0; font-size: clamp(2.75rem, 5.8vw, 5rem); font-weight: 500; line-height: 1.02; letter-spacing: -0.035em; max-width: 13ch; text-wrap: balance">Clear signal as you build.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #3A4656; max-width: 31rem">Every release has a first impression. We capture it, then listen again after every fix. Testers record their screen and voice as they try each feature, and each round becomes timestamped findings for your team and your coding agent.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-top: 6px">
+<a href="mailto:hello@loftwire.dev" style="text-decoration: none; background: #0A1520; color: #EEF2F6; padding: 16px 24px; border-radius: 2px; font-size: 17px; font-weight: 500">Get in touch</a>
+<a href="#how" style="padding: 16px 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 500">How it works ↓</a>
+</div>
+</div>
+<figure id="sample" style="flex: 1 1 440px; min-width: 0; margin: 0; background: #FFFFFF; border: 1px solid #0A1520; border-radius: 2px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #566375"><span>Sample · first impression</span><span>Tester 2 of 5</span></div>
+<div style="border: 1px solid #E1E6EC; border-radius: 2px; overflow: hidden"><svg viewBox="0 0 400 210" role="img" aria-label="Sample recording: a tester's screen in a document editor, pausing near the Save button, with their camera in the corner" style="display: block; width: 100%; height: auto">
+<defs><clipPath id="bube"><circle cx="356" cy="170" r="26"></circle></clipPath></defs>
+<rect width="400" height="210" fill="#FFFFFF"></rect>
+<rect width="400" height="22" fill="#EEF1F4"></rect>
+<circle cx="12" cy="11" r="3" fill="#D3DAE2"></circle><circle cx="22" cy="11" r="3" fill="#D3DAE2"></circle><circle cx="32" cy="11" r="3" fill="#D3DAE2"></circle>
+<rect x="130" y="6" width="140" height="10" rx="2" fill="#FFFFFF"></rect>
+<rect x="0" y="22" width="86" height="188" fill="#F6F8FA"></rect><rect x="12" y="40" width="54" height="6" rx="1" fill="#E1E6EC"></rect><rect x="12" y="56" width="44" height="6" rx="1" fill="#E1E6EC"></rect><rect x="12" y="72" width="60" height="6" rx="1" fill="#E1E6EC"></rect><rect x="12" y="88" width="38" height="6" rx="1" fill="#E1E6EC"></rect>
+<rect x="106" y="40" width="150" height="10" rx="1" fill="#8A97A8"></rect><rect x="106" y="66" width="252" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="80" width="230" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="94" width="262" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="108" width="196" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="122" width="240" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="136" width="214" height="6" rx="1" fill="#E1E6EC"></rect>
+<rect x="326" y="36" width="56" height="18" rx="2" fill="none" stroke="#8A97A8" stroke-width="1"></rect>
+<text x="354" y="48.5" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="8.5" fill="#8A97A8">Save</text>
+<rect x="318" y="30" width="72" height="30" rx="3" fill="none" stroke-width="1.2" stroke-dasharray="3 2" style="stroke: #B22B24"></rect>
+<path d="M344 60 L344 75 L348 71 L351 78 L354.5 76.6 L351.5 69.8 L357 69.8 Z" fill="#0A1520" stroke="#FFFFFF" stroke-width="1"></path>
+<circle cx="356" cy="170" r="27" fill="#FFFFFF"></circle>
+<g clip-path="url(#bube)"><rect x="330" y="144" width="52" height="52" fill="#D3DAE2"></rect><circle cx="356" cy="163" r="9" fill="#8A97A8"></circle><path d="M336 198 C338 180 374 180 376 198 Z" fill="#8A97A8"></path></g>
+</svg></div>
+<div>
+<div style="position: relative; height: 14px">
+<span style="position: absolute; left: 0; right: 0; top: 6px; height: 2px; background: #E1E6EC"></span>
+<span style="position: absolute; left: 0; width: 44%; top: 6px; height: 2px; background: #566375"></span><span style="position: absolute; left: 15%; top: 2px; width: 2px; height: 10px; margin-left: -1px; background: #566375"></span><span style="position: absolute; left: 73%; top: 2px; width: 2px; height: 10px; margin-left: -1px; background: #566375"></span>
+<span style="position: absolute; left: 44%; top: 0; width: 14px; height: 14px; margin-left: -7px; border-radius: 7px; background: #B22B24"></span>
+</div>
+<div style="display: flex; justify-content: space-between; margin-top: 6px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: #566375"><span>0:00</span><span style="color: #0A1520">1:52 · paused near Save</span><span>4:12</span></div>
+</div>
+<p style="margin: 0; font-size: 17px; line-height: 1.45; color: #0A1520">“Wait, did that save? I thought it would save on its own.”</p>
+<div style="border-top: 1px solid #E1E6EC; padding-top: 12px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #B22B24">Finding · linked to 1:52</span>
+<span style="font-size: 17px; font-weight: 500; letter-spacing: -0.01em; color: #0A1520">Testers expect the new editor to save automatically.</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: #566375">→ Slack · report page · your agent over MCP</span>
+</div>
+</figure>
+</section></div>
+
+<div style="background: #FFFFFF; border-top: 1px solid #E6EAEF">
+<section id="how" style="max-width: 1200px; margin: 0 auto; padding: 136px 24px 144px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 40rem"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #566375">How it works</p><h2 style="margin: 0; font-size: clamp(2rem, 3.4vw, 2.75rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; color: #0A1520">Targeted review, every time you ship.</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); column-gap: 40px; row-gap: 40px"><div style="padding: 20px 0 0; border-top: 1px solid #0A1520; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; color: #566375">01</span><h3 style="margin: 0; font-size: 21px; font-weight: 500; letter-spacing: -0.02em">Ship and send a link</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4656">Release a feature, then send one link to the people already around it: early-access customers, teammates, friends and investors.</p></div><div style="padding: 20px 0 0; border-top: 1px solid #0A1520; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; color: #566375">02</span><h3 style="margin: 0; font-size: 21px; font-weight: 500; letter-spacing: -0.02em">They try it out loud</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4656">Testers record their screen and voice while they use it, with camera optional. You hear what they expected and see where they hesitate.</p></div><div style="padding: 20px 0 0; border-top: 1px solid #0A1520; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; color: #566375">03</span><h3 style="margin: 0; font-size: 21px; font-weight: 500; letter-spacing: -0.02em">Findings, timestamped</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4656">Each recording becomes findings linked to the exact moment, ready for your team and your coding agent.</p></div><div style="padding: 20px 0 0; border-top: 2px solid #B22B24; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; color: #566375">04</span><h3 style="margin: 0; font-size: 21px; font-weight: 500; letter-spacing: -0.02em">Fix, then listen again</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #3A4656">Ship the fix and send the same link. Targeted review shows whether the hesitation is gone.</p></div></div>
+</section>
+</div>
+
+<section id="agents" style="background: #0A1520">
+<div style="max-width: 1200px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 40px"><div style="display: flex; flex-direction: column; gap: 12px; max-width: 40rem"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A97A8">Where findings land</p><h2 style="margin: 0; font-size: clamp(2rem, 3.4vw, 2.75rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; color: #EEF2F6">Wherever your team and your agent already work.</h2></div>
+<a href="#agents" style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; font-weight: 500; text-decoration: none; color: #EEF2F6; border-bottom: 1px solid #EEF2F6; padding: 12px 0 4px">How agents read findings →</a></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 40px"><div style="padding: 18px 0 0; border-top: 1px solid #24344A; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; font-weight: 500; letter-spacing: -0.02em; color: #EEF2F6">Slack</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C2CBD6">Your team sees new findings as they come in.</p></div><div style="padding: 18px 0 0; border-top: 1px solid #24344A; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; font-weight: 500; letter-spacing: -0.02em; color: #EEF2F6">Report page</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C2CBD6">One shareable page per release, every finding linked to its moment in the recording.</p></div><div style="padding: 18px 0 0; border-top: 1px solid #24344A; display: flex; flex-direction: column; gap: 8px"><h3 style="margin: 0; font-size: 19px; font-weight: 500; letter-spacing: -0.02em; color: #EEF2F6">Your coding agent</h3><p style="margin: 0; font-size: 15px; line-height: 1.55; color: #C2CBD6">Findings arrive over MCP, structured so your agent can act on them.</p></div></div>
+</div>
+</section>
+
+<div style="background: #FFFFFF; border-top: 1px solid #E6EAEF">
+<section id="services" style="max-width: 1200px; margin: 0 auto; padding: 136px 24px; display: flex; flex-wrap: wrap; gap: 40px 80px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #566375">White-glove</p><h2 style="margin: 0; font-size: clamp(2rem, 3.4vw, 2.75rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; color: #0A1520">Or we run it for you.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3A4656; max-width: 34rem">When you need more than a link, our team runs the whole study: we recruit the right testers, plan and run the sessions, and turn what we hear into priorities and a roadmap. We also run technical evaluations and code audits.</p>
+<a href="mailto:hello@loftwire.dev" style="align-self: flex-start; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; font-weight: 500; text-decoration: none; color: #0A1520; border-bottom: 1px solid #0A1520; padding: 12px 0 4px">Tell us what you need →</a></div>
+<ul style="flex: 1 1 340px; min-width: 0; list-style: none; margin: 0; padding: 0; border-top: 1px solid #D3DAE2; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.02em; color: #0A1520"><li style="padding: 12px 0; border-bottom: 1px solid #D3DAE2">Tester recruiting</li><li style="padding: 12px 0; border-bottom: 1px solid #D3DAE2">Study design and moderation</li><li style="padding: 12px 0; border-bottom: 1px solid #D3DAE2">Product and roadmap</li><li style="padding: 12px 0; border-bottom: 1px solid #D3DAE2">Technical evaluations</li><li style="padding: 12px 0; border-bottom: 1px solid #D3DAE2">Code audits</li></ul>
+</section>
+</div>
+
+<section id="story" style="background: #0A1520; color: #EEF2F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 136px 24px 120px; display: flex; flex-direction: column; gap: 56px">
+<figure style="margin: 0; min-width: 0">
+<div style="position: relative; border-radius: 2px; overflow: hidden; background: #0A1520">
+<img src="/images/signal-hill-1901.jpg" width="1280" height="691" loading="lazy" alt="Marconi's assistants launching the hexagonal kite on Signal Hill, Newfoundland, December 1901" style="display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.12) brightness(0.96)">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: #2C5A8A; mix-blend-mode: color; opacity: 0.32"></div>
+</div>
+<figcaption style="margin-top: 12px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; line-height: 1.5; letter-spacing: 0.04em; color: #8A97A8">Fig. 2 · Signal Hill, Dec. 1901 · Photo: James M. Vey, McClure's Magazine, Feb. 1902 · Library and Archives Canada, MIKAN 3281932 (public domain)</figcaption>
+</figure>
+<div style="display: flex; flex-wrap: wrap; gap: 32px 80px">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 20px"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A97A8">The name</p><h2 style="margin: 0; font-size: clamp(2rem, 3.4vw, 2.75rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; color: #EEF2F6">A wire held aloft. Listening.</h2>
+<p style="margin: 0; font-size: 22px; font-weight: 500; line-height: 1.35; letter-spacing: -0.015em; color: #EEF2F6">The kite lofted the wire. We find the signal.</p><div style="display: flex; gap: 10px" aria-label="Morse code for S"><span style="width: 8px; height: 8px; border-radius: 4px; background: #C32F27"></span><span style="width: 8px; height: 8px; border-radius: 4px; background: #C32F27"></span><span style="width: 8px; height: 8px; border-radius: 4px; background: #C32F27"></span></div></div>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C2CBD6">On 12 December 1901, Guglielmo Marconi and his team on Signal Hill, Newfoundland, flew a hexagonal kite carrying 500 feet of aerial wire. Through an earpiece they heard three faint clicks from Cornwall: the letter S, the first signal received across the Atlantic.</p>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #C2CBD6">Marconi later built his American station at South Wellfleet on Cape Cod, not far from where we work in Massachusetts.</p></div>
+</div>
+
+</div>
+</section>
+<section aria-label="Fig. 1" style="background: #060C13; border-top: 1px solid #1B2836">
+<figure role="img" aria-label="Fig. 1: an incoming signal travels across to the aerial wire held up by the kite, and down to the receiver" style="margin: 0; padding: 56px 0 40px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: flex-start; padding-right: max(24px, calc((100% - 1152px) / 2))"><div aria-hidden="true" style="flex: 1 1 auto; min-width: 40px; position: relative; height: 176px">
+<span style="position: absolute; left: 0; right: 0; top: 128px; height: 1px; background: repeating-linear-gradient(90deg, #5A6B80 0 3px, transparent 3px 6px)"></span><span style="position: absolute; top: 125px; width: 7px; height: 7px; border-radius: 4px; background: #8A97A8; left: calc(58% - 18px)"></span><span style="position: absolute; top: 125px; width: 7px; height: 7px; border-radius: 4px; background: #8A97A8; left: calc(58% - 4px)"></span><span style="position: absolute; top: 125px; width: 7px; height: 7px; border-radius: 4px; background: #8A97A8; left: calc(58% + 10px)"></span>
+</div><svg width="230" height="176" viewBox="0 0 230 176" aria-hidden="true" style="display: block; flex: 0 0 auto">
+<path d="M0 128 H104" stroke="#5A6B80" stroke-width="1" stroke-dasharray="3 3"></path>
+<path d="M103 124.5 L109 128 L103 131.5 Z" fill="#8A97A8"></path>
+<g transform="translate(112 54) scale(0.95) translate(-50 -50)"><path d="M50 6 L8 20 L8 80 L50 94 L92 80 L92 20 Z M8 20 H92 M8 80 H92" fill="none" stroke="#C2CBD6" stroke-width="1.6" stroke-linejoin="round"></path><path d="M50 6 V94" stroke-width="2" stroke-linecap="round" style="stroke: #C32F27"></path></g>
+<path d="M112 98.6 V156" stroke="#C2CBD6" stroke-width="1"></path>
+<circle cx="112" cy="162" r="4" fill="#C2CBD6"></circle>
+<g font-family="JetBrains Mono, monospace" font-size="11" fill="#8A97A8"><text x="166" y="58">kite</text><text x="124" y="166">receiver</text></g>
+</svg></div>
+<div style="max-width: 1200px; width: 100%; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; line-height: 1.5; letter-spacing: 0.04em; color: #8A97A8"><figcaption>Fig. 1 · The kite held the wire up; the receiver below caught the signal.</figcaption><span>Signal · 3 clicks · the letter S</span></div>
+</figure>
+</section>
+
+<section id="book" style="background: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: 160px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 24px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #566375">For AI founders and small product teams</p>
+<h2 style="margin: 0; font-size: clamp(2.2rem, 4vw, 3.25rem); font-weight: 500; line-height: 1.05; letter-spacing: -0.035em; max-width: 44rem; text-wrap: balance; color: #0A1520">Tell us what you're building. We'll show you how we'd test it.</h2>
+<a href="mailto:hello@loftwire.dev" style="text-decoration: none; background: #B22B24; color: #FFFFFF; padding: 16px 26px; border-radius: 2px; font-size: 17px; font-weight: 500; margin-top: 6px">Get in touch</a>
+
+</div>
+</section>
+
+<section id="contact" aria-label="Get in touch" style="background: #FFFFFF; border-top: 1px solid #D3DAE2">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<p style="margin: 0; font-size: 17px; line-height: 1.5; color: #3A4656">Questions, or work that isn't listed here?</p>
+<a href="mailto:hello@loftwire.dev" style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; padding: 12px 0; color: #0A1520">hello@loftwire.dev</a>
+</div>
+</section>
+
+<footer style="background: #0A1520; color: #C2CBD6; border-top: 1px solid #1B2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 26px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px"><svg width="18" height="18" viewBox="0 0 100 100" aria-hidden="true"><path d="M44.5 7.8 L6 19 L6 81 L44.5 92.2 Z" fill="#EEF2F6"></path><path d="M55.5 7.8 L94 19 L94 81 L55.5 92.2 Z" fill="#EEF2F6"></path></svg><span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 15px; color: #EEF2F6; font-weight: 600; letter-spacing: -0.02em">Loftwire</span><span style="color: #8A97A8">Technology &amp; services for AI product teams</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="#how" style="color: #C2CBD6">How it works</a><a href="#agents" style="color: #C2CBD6">For agents</a><a href="mailto:hello@loftwire.dev" style="color: #C2CBD6">Contact</a></div>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
