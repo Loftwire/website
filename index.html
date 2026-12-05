@@ -41,7 +41,30 @@ a{color:#0A1520}a:hover{opacity:0.8}
 <a href="#how" style="padding: 16px 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 500">How it works ↓</a>
 </div>
 </div>
-<figure id="sample" style="flex: 1 1 440px; min-width: 0; margin: 0; background: #FFFFFF; border: 1px solid #0A1520; border-radius: 2px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+<style>
+/* Hero card: plays once, ~6.5 s. Every element ends on its static v19d state. */
+.lw-anim{--d:0.6s}
+.lw-anim .lw-cur{transform-box:fill-box;transform-origin:0 0;animation:lwCur 2.6s cubic-bezier(.45,.05,.3,1) var(--d) both}
+@keyframes lwCur{0%{transform:translate(-200px,40px);opacity:0}8%{opacity:1}35%{transform:translate(-150px,72px)}62%{transform:translate(-48px,30px)}82%{transform:translate(-8px,-6px)}100%{transform:translate(0,0)}}
+.lw-anim .lw-box{transform-box:fill-box;transform-origin:50% 50%;animation:lwBox .9s ease-out calc(var(--d) + 2.5s) both}
+@keyframes lwBox{0%{opacity:0;transform:scale(1.18)}45%{opacity:1;transform:scale(.97)}100%{opacity:1;transform:scale(1)}}
+.lw-anim .lw-fill{animation:lwFill 2.6s cubic-bezier(.45,.05,.3,1) var(--d) both}
+@keyframes lwFill{from{width:0}to{width:44%}}
+.lw-anim .lw-dot{animation:lwDot 2.6s cubic-bezier(.45,.05,.3,1) var(--d) both}
+@keyframes lwDot{from{left:0}to{left:44%}}
+.lw-anim .lw-tick{animation:lwIn .3s ease-out calc(var(--d) + 1.2s) both}
+.lw-anim .lw-time{animation:lwIn .5s ease-out calc(var(--d) + 2.7s) both}
+.lw-anim .lw-q{animation:lwUp .7s ease-out calc(var(--d) + 3.3s) both}
+.lw-anim .lw-rule{animation:lwRule .6s ease-out calc(var(--d) + 4.2s) both}
+@keyframes lwRule{from{border-top-color:transparent}to{border-top-color:#E1E6EC}}
+.lw-anim .lw-f1{animation:lwUp .5s ease-out calc(var(--d) + 4.3s) both}
+.lw-anim .lw-f2{animation:lwUp .5s ease-out calc(var(--d) + 4.6s) both}
+.lw-anim .lw-f3{animation:lwIn .6s ease-out calc(var(--d) + 5.2s) both}
+@keyframes lwIn{from{opacity:0}to{opacity:1}}
+@keyframes lwUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.lw-anim *{animation:none !important}}
+</style>
+<figure id="sample" class="lw-anim" style="flex: 1 1 440px; min-width: 0; margin: 0; background: #FFFFFF; border: 1px solid #0A1520; border-radius: 2px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #566375"><span>Sample · first impression</span><span>Tester 2 of 5</span></div>
 <div style="border: 1px solid #E1E6EC; border-radius: 2px; overflow: hidden"><svg viewBox="0 0 400 210" role="img" aria-label="Sample recording: a tester's screen in a document editor, pausing near the Save button, with their camera in the corner" style="display: block; width: 100%; height: auto">
 <defs><clipPath id="bube"><circle cx="356" cy="170" r="26"></circle></clipPath></defs>
@@ -53,24 +76,24 @@ a{color:#0A1520}a:hover{opacity:0.8}
 <rect x="106" y="40" width="150" height="10" rx="1" fill="#8A97A8"></rect><rect x="106" y="66" width="252" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="80" width="230" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="94" width="262" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="108" width="196" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="122" width="240" height="6" rx="1" fill="#E1E6EC"></rect><rect x="106" y="136" width="214" height="6" rx="1" fill="#E1E6EC"></rect>
 <rect x="326" y="36" width="56" height="18" rx="2" fill="none" stroke="#8A97A8" stroke-width="1"></rect>
 <text x="354" y="48.5" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="8.5" fill="#8A97A8">Save</text>
-<rect x="318" y="30" width="72" height="30" rx="3" fill="none" stroke-width="1.2" stroke-dasharray="3 2" style="stroke: #B22B24"></rect>
-<path d="M344 60 L344 75 L348 71 L351 78 L354.5 76.6 L351.5 69.8 L357 69.8 Z" fill="#0A1520" stroke="#FFFFFF" stroke-width="1"></path>
+<rect class="lw-box" x="318" y="30" width="72" height="30" rx="3" fill="none" stroke-width="1.2" stroke-dasharray="3 2" style="stroke: #B22B24"></rect>
+<path class="lw-cur" d="M344 60 L344 75 L348 71 L351 78 L354.5 76.6 L351.5 69.8 L357 69.8 Z" fill="#0A1520" stroke="#FFFFFF" stroke-width="1"></path>
 <circle cx="356" cy="170" r="27" fill="#FFFFFF"></circle>
 <g clip-path="url(#bube)"><rect x="330" y="144" width="52" height="52" fill="#D3DAE2"></rect><circle cx="356" cy="163" r="9" fill="#8A97A8"></circle><path d="M336 198 C338 180 374 180 376 198 Z" fill="#8A97A8"></path></g>
 </svg></div>
 <div>
 <div style="position: relative; height: 14px">
 <span style="position: absolute; left: 0; right: 0; top: 6px; height: 2px; background: #E1E6EC"></span>
-<span style="position: absolute; left: 0; width: 44%; top: 6px; height: 2px; background: #566375"></span><span style="position: absolute; left: 15%; top: 2px; width: 2px; height: 10px; margin-left: -1px; background: #566375"></span><span style="position: absolute; left: 73%; top: 2px; width: 2px; height: 10px; margin-left: -1px; background: #566375"></span>
-<span style="position: absolute; left: 44%; top: 0; width: 14px; height: 14px; margin-left: -7px; border-radius: 7px; background: #B22B24"></span>
+<span class="lw-fill" style="position: absolute; left: 0; width: 44%; top: 6px; height: 2px; background: #566375"></span><span class="lw-tick" style="position: absolute; left: 15%; top: 2px; width: 2px; height: 10px; margin-left: -1px; background: #566375"></span><span style="position: absolute; left: 73%; top: 2px; width: 2px; height: 10px; margin-left: -1px; background: #566375"></span>
+<span class="lw-dot" style="position: absolute; left: 44%; top: 0; width: 14px; height: 14px; margin-left: -7px; border-radius: 7px; background: #B22B24"></span>
 </div>
-<div style="display: flex; justify-content: space-between; margin-top: 6px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: #566375"><span>0:00</span><span style="color: #0A1520">1:52 · paused near Save</span><span>4:12</span></div>
+<div style="display: flex; justify-content: space-between; margin-top: 6px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: #566375"><span>0:00</span><span class="lw-time" style="color: #0A1520">1:52 · paused near Save</span><span>4:12</span></div>
 </div>
-<p style="margin: 0; font-size: 17px; line-height: 1.45; color: #0A1520">“Wait, did that save? I thought it would save on its own.”</p>
-<div style="border-top: 1px solid #E1E6EC; padding-top: 12px; display: flex; flex-direction: column; gap: 6px">
-<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #B22B24">Finding · linked to 1:52</span>
-<span style="font-size: 17px; font-weight: 500; letter-spacing: -0.01em; color: #0A1520">Testers expect the new editor to save automatically.</span>
-<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: #566375">→ Slack · report page · your agent over MCP</span>
+<p class="lw-q" style="margin: 0; font-size: 17px; line-height: 1.45; color: #0A1520">“Wait, did that save? I thought it would save on its own.”</p>
+<div class="lw-rule" style="border-top: 1px solid #E1E6EC; padding-top: 12px; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #B22B24" class="lw-f1">Finding · linked to 1:52</span>
+<span class="lw-f2" style="font-size: 17px; font-weight: 500; letter-spacing: -0.01em; color: #0A1520">Testers expect the new editor to save automatically.</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: #566375" class="lw-f3">→ Slack · report page · your agent over MCP</span>
 </div>
 </figure>
 </section></div>
