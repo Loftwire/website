@@ -24,12 +24,15 @@ a{color:#0A1520}a:hover{opacity:0.8}
 </head>
 <body>
 <div style="background-color: #FFFFFF; color: #0A1520; font-family: 'Space Grotesk', system-ui, sans-serif; min-height: 100vh">
-<header style="background: #0A1520; color: #EEF2F6">
-<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #EEF2F6"><svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true"><path d="M44.5 7.8 L6 19 L6 81 L44.5 92.2 Z" fill="#EEF2F6"></path><path d="M55.5 7.8 L94 19 L94 81 L55.5 92.2 Z" fill="#C32F27"></path></svg><span style="font-size: 21px; font-weight: 600; letter-spacing: -0.03em">Loftwire</span></a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><a href="/#how" style="color: #C2CBD6; text-decoration: none">How it works</a><a href="/docs" style="color: #C2CBD6; text-decoration: none">Docs</a><a href="/pricing" style="color: #C2CBD6; text-decoration: none">Pricing</a><a href="/about" style="color: #EEF2F6; text-decoration: none; border-bottom: 1px solid #C32F27; padding-bottom: 2px">About</a><a href="/contact" style="color: #EEF2F6; text-decoration: none; border: 1px solid #5A6B80; padding: 10px 14px; border-radius: 2px">Book a demo</a><a href="/signup" style="color: #0A1520; text-decoration: none; background: #EEF2F6; padding: 11px 16px; border-radius: 2px; font-weight: 600">Get started</a></nav>
+<div class="lw night" data-theme="dark" style="min-height: 0">
+<script>(function(){try{var t=localStorage.getItem("lw-theme");if(t)document.currentScript.parentNode.setAttribute("data-theme",t);}catch(e){}})();</script>
+<header  style="position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line)">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px">
+<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none"><svg width="26" height="26" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 L8 20 L8 80 L50 94 L92 80 L92 20 Z M8 20 H92 M8 80 H92" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"></path><path d="M50 6 V94" stroke="var(--accent)" stroke-width="7" stroke-linecap="round"></path></svg><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.03em">Loftwire</span></a>
+<nav aria-label="Main" class="nav-links" style="display: flex; gap: 28px; font-size: 14px; color: var(--body)"><a href="/#how" style="text-decoration: none">How it works</a><a href="/docs" style="text-decoration: none">Docs</a><a href="/pricing" style="text-decoration: none">Pricing</a><a href="/about" style="text-decoration: none; color: var(--text); border-bottom: 1px solid var(--accent); padding-bottom: 2px">About</a></nav>
+<div style="display: flex; align-items: center; gap: 10px"><button type="button" class="toggle" data-theme-toggle aria-label="Switch between light and dark"><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button><a href="/login" class="hide-m" style="font-size: 14px; text-decoration: none; color: var(--body); padding: 0 6px">Log in</a><a href="/contact" class="btn btn-ghost hide-m" style="padding: 9px 14px; font-size: 14px">Book a demo</a><a href="/signup" class="btn btn-solid" style="padding: 9px 14px; font-size: 14px">Get started</a></div>
+</div></header>
 </div>
-</header>
 <style>
 /* Fig. 1 signal: armed by script when it scrolls into view; static otherwise. */
 .lw-f1 .lw-s{--o:0px}
@@ -108,12 +111,71 @@ a{color:#0A1520}a:hover{opacity:0.8}
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 6px"><a href="/signup" style="text-decoration: none; background: #B22B24; color: #FFFFFF; border: 1px solid #B22B24; padding: 15px 24px; border-radius: 2px; font-size: 17px; font-weight: 500">Get started</a><a href="/contact" style="text-decoration: none; background: #FFFFFF; color: #0A1520; border: 1px solid #0A1520; padding: 15px 24px; border-radius: 2px; font-size: 17px; font-weight: 500">Book a demo</a></div>
 </div></section>
 <section aria-label="Get in touch" style="background: #FFFFFF; border-top: 1px solid #D3DAE2"><div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px"><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #3A4656">Based in Massachusetts. Questions?</p><a href="mailto:hello@loftwire.dev" style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; padding: 12px 0; color: #0A1520">hello@loftwire.dev</a></div></section>
-<footer style="background: #0A1520; color: #C2CBD6; border-top: 1px solid #1B2836">
-<div style="max-width: 1200px; margin: 0 auto; padding: 26px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em">
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px"><svg width="18" height="18" viewBox="0 0 100 100" aria-hidden="true"><path d="M44.5 7.8 L6 19 L6 81 L44.5 92.2 Z" fill="#EEF2F6"></path><path d="M55.5 7.8 L94 19 L94 81 L55.5 92.2 Z" fill="#C32F27"></path></svg><span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 15px; color: #EEF2F6; font-weight: 600; letter-spacing: -0.02em">Loftwire</span><span style="color: #8A97A8">Feedback instrumentation for product teams</span></div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="/#how" style="color: #C2CBD6">How it works</a><a href="/docs" style="color: #C2CBD6">Docs</a><a href="/pricing" style="color: #C2CBD6">Pricing</a><a href="/about" style="color: #C2CBD6">About</a><a href="/contact" style="color: #C2CBD6">Contact</a><a href="/login" style="color: #C2CBD6">Log in</a></div>
+<div class="lw night" data-theme="dark" style="min-height: 0">
+<script>(function(){try{var t=localStorage.getItem("lw-theme");if(t)document.currentScript.parentNode.setAttribute("data-theme",t);}catch(e){}})();</script>
+<footer  style="border-top: 1px solid var(--line); background: var(--bg2)"><div class="wrap" style="padding-top: 64px; padding-bottom: 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px"><span style="display: flex; align-items: center; gap: 10px"><svg width="26" height="26" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 L8 20 L8 80 L50 94 L92 80 L92 20 Z M8 20 H92 M8 80 H92" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"></path><path d="M50 6 V94" stroke="var(--accent)" stroke-width="7" stroke-linecap="round"></path></svg><span style="font-size: 18px; font-weight: 600; letter-spacing: -0.03em">Loftwire</span></span><span style="font-size: 14px; line-height: 1.5; color: var(--muted); max-width: 18rem">Feedback instrumentation for product teams and their coding agents.</span><a href="mailto:hello@loftwire.dev" class="mono" style="font-size: 13px; color: var(--body)">hello@loftwire.dev</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; color: var(--text)">Product</span><a href="/#how" style="font-size: 14px; color: var(--muted); text-decoration: none">How it works</a><a href="/pricing" style="font-size: 14px; color: var(--muted); text-decoration: none">Pricing</a><a href="/docs" style="font-size: 14px; color: var(--muted); text-decoration: none">Docs</a><a href="/#agents" style="font-size: 14px; color: var(--muted); text-decoration: none">For coding agents</a></div><div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; color: var(--text)">Company</span><a href="/about" style="font-size: 14px; color: var(--muted); text-decoration: none">About</a><a href="/contact" style="font-size: 14px; color: var(--muted); text-decoration: none">Contact</a><a href="/contact" style="font-size: 14px; color: var(--muted); text-decoration: none">Book a demo</a></div><div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; color: var(--text)">Account</span><a href="/signup" style="font-size: 14px; color: var(--muted); text-decoration: none">Get started</a><a href="/login" style="font-size: 14px; color: var(--muted); text-decoration: none">Log in</a></div>
 </div>
-</footer>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--faint)"><span>© 2026 Loftwire · Massachusetts</span><button type="button" class="toggle" data-theme-toggle aria-label="Switch between light and dark"><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button></div>
+</div></footer>
 </div>
+</div>
+<style>
+.lw,.lw [data-theme="dark"]{--bg:#0A1520;--bg2:#0D1A27;--panel:#111F2E;--panel2:#0E1A27;--line:#1E2E41;--line2:#2A3D54;--text:#EEF2F6;--body:#C2CBD6;--muted:#8A97A8;--faint:#5E6E82;--accent:#C32F27;--accentText:#E0574F;--btn:#EEF2F6;--btnText:#0A1520;--ghost:#2A3D54;--chip:#132233;--grid:rgba(138,151,168,0.10);--glow:rgba(195,47,39,0.16);--shadow:0 40px 80px rgba(0,0,0,0.45);--photo:0.10;--high:#E0574F;--med:#D99A3A;--low:#6F8FB0;--ok:#4FB286}
+.lw{background:var(--bg);color:var(--text);font-family:'Space Grotesk',system-ui,sans-serif;min-height:100vh;transition:background .3s,color .3s}
+.lw[data-theme="light"],.lw [data-theme="light"]{--bg:#FFFFFF;--bg2:#F5F7F9;--panel:#FFFFFF;--panel2:#F7F9FB;--line:#E3E8EE;--line2:#D3DAE2;--text:#0A1520;--body:#3A4656;--muted:#566375;--faint:#8A97A8;--accent:#B22B24;--accentText:#B22B24;--btn:#0A1520;--btnText:#FFFFFF;--ghost:#D3DAE2;--chip:#F1F4F7;--grid:rgba(10,21,32,0.06);--glow:rgba(178,43,36,0.08);--shadow:0 30px 60px rgba(10,21,32,0.14);--photo:0.07;--high:#B22B24;--med:#9A5B06;--low:#3E6A93;--ok:#1E7A52}
+.lw [data-theme]{color:var(--text)}.lw section[data-theme],.lw footer[data-theme]{background:var(--bg)}.lw.mixed [data-theme-toggle]{display:none}
+.lw.night[data-theme="dark"],.lw.night[data-theme="dark"] [data-theme="dark"]{--bg:#060C13;--bg2:#09111A;--panel:#0C1621;--panel2:#09121B;--line:#17222E;--line2:#22303F;--chip:#0E1924;--ghost:#22303F;--shadow:0 40px 80px rgba(0,0,0,0.6);--photo:0.09}
+.lw a{color:inherit}.lw a:hover{opacity:.85}
+.lw .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.lw .mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.lw .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:13px 20px;border-radius:8px;font-size:16px;font-weight:500;border:1px solid transparent;line-height:1.2}
+.lw .btn-primary{background:var(--accent);color:#FFFFFF}
+.lw .btn-ghost{border-color:var(--ghost);color:var(--text)}
+.lw .btn-solid{background:var(--btn);color:var(--btnText)}
+.lw .chip{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--chip);color:var(--text);font:inherit;font-size:14px;cursor:pointer}
+.lw .h2{margin:0;font-size:clamp(2rem,4vw,3.25rem);font-weight:500;line-height:1.06;letter-spacing:-0.035em;text-wrap:balance}
+.lw .h2 span{color:var(--faint)}
+.lw .label{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lw .card{background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.lw .sev{display:inline-flex;align-items:center;gap:6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.lw .sev i{width:7px;height:7px;border-radius:4px;display:inline-block}
+.lw .tbl-row{display:grid;grid-template-columns:86px minmax(0,1fr) 92px 64px 62px;gap:12px;align-items:center;padding:11px 16px;border-top:1px solid var(--line);font-size:13px}
+.lw .split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.lw .step{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:32px 64px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.lw .num{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.08em;color:var(--muted);display:flex;align-items:center;gap:12px}.lw .num::after{content:"";flex:0 0 40px;height:1px;background:var(--line2)}
+.lw .toggle{width:36px;height:36px;border-radius:8px;border:1px solid var(--ghost);background:transparent;color:var(--text);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.lw .toggle .sun{display:none}.lw[data-theme="light"] .toggle .sun{display:block}.lw[data-theme="light"] .toggle .moon{display:none}
+.lw .photo{filter:grayscale(1) contrast(1.12) brightness(0.95)}
+.lw .tint{position:absolute;inset:0;background:#2C5A8A;mix-blend-mode:color;opacity:.32}
+@media (max-width:900px){.lw .split,.lw .step{grid-template-columns:minmax(0,1fr)}.lw .sidebar{display:none !important}.lw .hide-m{display:none !important}.lw .tbl-row{grid-template-columns:76px minmax(0,1fr) 56px}.lw .nav-links{display:none !important}.lw .frame-body{grid-template-columns:minmax(0,1fr) !important}.lw .float{position:relative !important;right:auto !important;bottom:auto !important;margin:16px auto 0;width:auto !important}}
+</style>
+<script>
+(function () {
+  var roots = Array.prototype.slice.call(document.querySelectorAll('.lw'));
+  if (!roots.length) return;
+  var root = roots[0];
+  var mixed = root.classList.contains('mixed');
+  function setAll(t) { roots.forEach(function (r) { r.setAttribute('data-theme', t); }); }
+  try { var saved = localStorage.getItem('lw-theme'); if (saved && !mixed) setAll(saved); } catch (e) {}
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-theme-toggle]');
+    if (t) {
+      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      setAll(next);
+      try { localStorage.setItem('lw-theme', next); } catch (err) {}
+      return;
+    }
+    var c = e.target.closest && e.target.closest('[data-copy-text]');
+    if (c && navigator.clipboard) {
+      var label = c.querySelector('span'); var old = label ? label.textContent : '';
+      navigator.clipboard.writeText(c.getAttribute('data-copy-text')).then(function () { if (label) { label.textContent = 'Copied'; setTimeout(function () { label.textContent = old; }, 1600); } });
+    }
+  });
+})();
+</script>
+<style>@media (max-width:900px){.lw .split-2{grid-template-columns:minmax(0,1fr) !important}.lw .split > *{justify-self:start !important}}</style>
 </body>
 </html>
