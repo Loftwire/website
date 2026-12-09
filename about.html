@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · Loftwire</title>
+<meta name="description" content="A wire held aloft, listening. Why we are called Loftwire, from Signal Hill in 1901 to South Wellfleet on Cape Cod.">
+<link rel="canonical" href="https://loftwire.dev/about">
+<meta name="theme-color" content="#0A1520">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://loftwire.dev/about">
+<meta property="og:title" content="About · Loftwire">
+<meta property="og:description" content="A wire held aloft, listening. Why we are called Loftwire, from Signal Hill in 1901 to South Wellfleet on Cape Cod.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#0A1520}a:hover{opacity:0.8}
+</style>
+</head>
+<body>
+<div style="background-color: #FFFFFF; color: #0A1520; font-family: 'Space Grotesk', system-ui, sans-serif; min-height: 100vh">
+<header style="background: #0A1520; color: #EEF2F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #EEF2F6"><svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true"><path d="M44.5 7.8 L6 19 L6 81 L44.5 92.2 Z" fill="#EEF2F6"></path><path d="M55.5 7.8 L94 19 L94 81 L55.5 92.2 Z" fill="#C32F27"></path></svg><span style="font-size: 21px; font-weight: 600; letter-spacing: -0.03em">Loftwire</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><a href="/#how" style="color: #C2CBD6; text-decoration: none">How it works</a><a href="/docs" style="color: #C2CBD6; text-decoration: none">Docs</a><a href="/pricing" style="color: #C2CBD6; text-decoration: none">Pricing</a><a href="/about" style="color: #EEF2F6; text-decoration: none; border-bottom: 1px solid #C32F27; padding-bottom: 2px">About</a><a href="/contact" style="color: #EEF2F6; text-decoration: none; border: 1px solid #5A6B80; padding: 10px 14px; border-radius: 2px">Book a demo</a><a href="/signup" style="color: #0A1520; text-decoration: none; background: #EEF2F6; padding: 11px 16px; border-radius: 2px; font-weight: 600">Get started</a></nav>
+</div>
+</header>
+<style>
+/* Fig. 1 signal: armed by script when it scrolls into view; static otherwise. */
+.lw-f1 .lw-s{--o:0px}
+.lw-f1 .lw-s2{--o:14px}.lw-f1 .lw-s3{--o:28px}
+.lw-f1 .lw-fx{opacity:0}
+.lw-f1.lw-armed .lw-s{opacity:0}
+.lw-f1.lw-go .lw-s{animation:lwTravel 5.8s linear both}
+@keyframes lwTravel{
+0%{left:calc(-2% + var(--o));opacity:0;background:#C32F27}
+5%{opacity:1}
+43%{left:calc(100% - 44px + var(--o));opacity:1;background:#C32F27}
+46%{left:calc(100% - 38px + var(--o));opacity:0;background:#C32F27}
+47%{left:calc(58% - 18px + var(--o));opacity:0;background:#8A97A8}
+88%{left:calc(58% - 18px + var(--o));opacity:0;background:#8A97A8}
+100%{left:calc(58% - 18px + var(--o));opacity:1;background:#8A97A8}}
+.lw-f1.lw-go .lw-arrow{animation:lwArrow .6s ease-out 2.45s both}
+@keyframes lwArrow{0%{fill:#8A97A8}30%{fill:#C32F27}100%{fill:#8A97A8}}
+.lw-f1.lw-go .lw-glow{animation:lwGlow 1.1s ease-out 2.6s both}
+@keyframes lwGlow{0%{opacity:0}30%{opacity:.45}100%{opacity:0}}
+.lw-f1.lw-go .lw-tail{animation:lwTail 1.6s ease-out 2.9s both}
+@keyframes lwTail{0%{stroke-dashoffset:1;opacity:1}30%{stroke-dashoffset:0;opacity:1}75%{opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+.lw-f1.lw-go .lw-rx{animation:lwClick .36s ease-out both}
+.lw-f1.lw-go .lw-rx1{animation-delay:3.4s}.lw-f1.lw-go .lw-rx2{animation-delay:3.8s}.lw-f1.lw-go .lw-rx3{animation-delay:4.2s}
+@keyframes lwClick{0%{opacity:0}25%{opacity:1}100%{opacity:0}}
+.lw-f1 .lw-ring{transform-box:fill-box;transform-origin:50% 50%}
+.lw-f1.lw-go .lw-ring{animation:lwRing .9s cubic-bezier(.2,.6,.3,1) both}
+.lw-f1.lw-go .lw-ring1{animation-delay:3.4s}.lw-f1.lw-go .lw-ring2{animation-delay:3.8s}.lw-f1.lw-go .lw-ring3{animation-delay:4.2s}
+@keyframes lwRing{0%{opacity:0;transform:scale(1)}5%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(4)}}
+.lw-f1.lw-go .lw-lbl{animation:lwLbl 2.4s ease-out 3.4s both}
+@keyframes lwLbl{0%{color:#8A97A8}15%{color:#EEF2F6}70%{color:#EEF2F6}100%{color:#8A97A8}}
+@media (prefers-reduced-motion: reduce){.lw-f1 *{animation:none !important}.lw-f1.lw-armed .lw-s{opacity:1}}
+</style>
+<section id="story" style="background: #0A1520; color: #EEF2F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 104px 24px 112px; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px 64px">
+<div style="flex: 1 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 18px"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A97A8">About · The name</p><h1 style="margin: 0; font-size: clamp(2.75rem, 5.6vw, 4.75rem); font-weight: 500; line-height: 1.02; letter-spacing: -0.035em; text-wrap: balance; color: #EEF2F6">A wire held aloft. Listening.</h1></div>
+<div style="flex: 0 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding-bottom: 8px"><p style="margin: 0; font-size: 21px; line-height: 1.4; font-weight: 500; letter-spacing: -0.015em; color: #EEF2F6">The kite lofted the wire. We find the signal.</p><div style="display: flex; gap: 10px" aria-label="Morse code for S"><span style="width: 8px; height: 8px; border-radius: 4px; background: #C32F27"></span><span style="width: 8px; height: 8px; border-radius: 4px; background: #C32F27"></span><span style="width: 8px; height: 8px; border-radius: 4px; background: #C32F27"></span></div></div>
+</div>
+<figure style="margin: 0; min-width: 0"><div style="position: relative; border-radius: 2px; overflow: hidden; background: #0A1520"><img src="/images/signal-hill-1901.jpg" loading="lazy" decoding="async" alt="Marconi's assistants launching the hexagonal kite on Signal Hill, Newfoundland, December 1901" style="display: block; width: 100%; height: auto; filter: grayscale(1) contrast(1.12) brightness(0.96)"><div aria-hidden="true" style="position: absolute; inset: 0; background: #2C5A8A; mix-blend-mode: color; opacity: 0.32"></div></div><figcaption style="margin-top: 12px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; line-height: 1.5; letter-spacing: 0.04em; color: #8A97A8">Fig. 1 · Signal Hill, Dec. 1901 · Photo: James M. Vey, McClure's Magazine, Feb. 1902 · Library and Archives Canada, MIKAN 3281932 (public domain)</figcaption></figure>
+<div style="display: flex; flex-direction: column; gap: 22px; padding-top: 32px; border-top: 1px solid #24344A"><p style="margin: 0; font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.6; color: #C2CBD6">On 12 December 1901, Marconi’s team on Signal Hill, Newfoundland, flew a hexagonal kite carrying 500 feet of aerial wire. The first kite had been lost to a gale. The second held, and through an earpiece they heard three faint clicks sent from Cornwall: the letter S, the first signal ever received across the Atlantic.</p><p style="margin: 0; font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.6; color: #C2CBD6">Marconi went on to build his American station on the Cape Cod shore at South Wellfleet. On 18 January 1903 it carried greetings between President Theodore Roosevelt and King Edward VII, the first public two-way wireless exchange between America and Europe. Most of the site has since fallen into the Atlantic. We’re based in Massachusetts, not far from where that signal went out.</p><p style="margin: 0; font-size: clamp(1.125rem, 1.6vw, 1.375rem); line-height: 1.6; color: #EEF2F6">That kite lofted the wire. We do the same for your product: get it up high enough to catch what real users are telling you.</p></div>
+</div>
+</section>
+<section id="fig1" class="lw-f1" aria-label="Fig. 2" style="background: #060C13; border-top: 1px solid #1B2836">
+<figure role="img" aria-label="Fig. 2: an incoming signal travels across to the aerial wire held up by the kite, and down to the receiver" style="margin: 0; padding: 56px 0 40px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; align-items: flex-start; padding-right: max(24px, calc((100% - 1152px) / 2))"><div aria-hidden="true" style="flex: 1 1 auto; min-width: 40px; position: relative; height: 176px">
+<span style="position: absolute; left: 0; right: 0; top: 128px; height: 1px; background: repeating-linear-gradient(90deg, #5A6B80 0 3px, transparent 3px 6px)"></span><span class="lw-s lw-s1" style="position: absolute; top: 125px; width: 7px; height: 7px; border-radius: 4px; background: #8A97A8; left: calc(58% - 18px)"></span><span class="lw-s lw-s2" style="position: absolute; top: 125px; width: 7px; height: 7px; border-radius: 4px; background: #8A97A8; left: calc(58% - 4px)"></span><span class="lw-s lw-s3" style="position: absolute; top: 125px; width: 7px; height: 7px; border-radius: 4px; background: #8A97A8; left: calc(58% + 10px)"></span>
+</div><svg width="230" height="176" viewBox="0 0 230 176" aria-hidden="true" style="display: block; flex: 0 0 auto">
+<path d="M0 128 H104" stroke="#5A6B80" stroke-width="1" stroke-dasharray="3 3"></path>
+<path class="lw-arrow" d="M103 124.5 L109 128 L103 131.5 Z" fill="#8A97A8"></path>
+<g transform="translate(112 54) scale(0.95) translate(-50 -50)"><path d="M50 6 L8 20 L8 80 L50 94 L92 80 L92 20 Z M8 20 H92 M8 80 H92" fill="none" stroke="#C2CBD6" stroke-width="1.6" stroke-linejoin="round"></path><path class="lw-fx lw-glow" d="M50 6 V94" stroke="#C32F27" stroke-width="9" stroke-linecap="round"></path><path d="M50 6 V94" stroke-width="2" stroke-linecap="round" style="stroke: #C32F27"></path></g>
+<path d="M112 98.6 V156" stroke="#C2CBD6" stroke-width="1"></path>
+<circle cx="112" cy="162" r="4" fill="#C2CBD6"></circle><path class="lw-fx lw-tail" d="M112 98.6 V156" pathLength="1" stroke="#C32F27" stroke-width="1.6" stroke-dasharray="1 1"></path><circle class="lw-fx lw-rx lw-rx1" cx="112" cy="162" r="4" fill="#C32F27"></circle><circle class="lw-fx lw-rx lw-rx2" cx="112" cy="162" r="4" fill="#C32F27"></circle><circle class="lw-fx lw-rx lw-rx3" cx="112" cy="162" r="4" fill="#C32F27"></circle><circle class="lw-fx lw-ring lw-ring1" cx="112" cy="162" r="4" fill="none" stroke="#C32F27" stroke-width="1"></circle><circle class="lw-fx lw-ring lw-ring2" cx="112" cy="162" r="4" fill="none" stroke="#C32F27" stroke-width="1"></circle><circle class="lw-fx lw-ring lw-ring3" cx="112" cy="162" r="4" fill="none" stroke="#C32F27" stroke-width="1"></circle>
+<path d="M72.1 4 H151.9 M72.1 0.5 V7.5 M151.9 0.5 V7.5" stroke="#5A6B80" stroke-width="0.8"></path><path d="M174 12.2 V95.8 M170.5 12.2 H177.5 M170.5 95.8 H177.5" stroke="#5A6B80" stroke-width="0.8"></path><g font-family="JetBrains Mono, monospace" font-size="11" fill="#8A97A8"><text x="66" y="8" text-anchor="end">spar</text><text x="182" y="58">spine</text><text x="124" y="166">receiver</text></g>
+</svg></div>
+<div style="max-width: 1200px; width: 100%; margin: 0 auto; padding: 0 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; line-height: 1.5; letter-spacing: 0.04em; color: #8A97A8"><figcaption>Fig. 2 · The kite held the wire up; the receiver below caught the signal.</figcaption><span class="lw-lbl">Signal · 3 clicks · the letter S</span></div>
+</figure>
+</section>
+<script>
+(function () {
+  var s = document.getElementById('fig1');
+  if (!s || !('IntersectionObserver' in window)) return;
+  if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  s.classList.add('lw-armed');
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { s.classList.add('lw-go'); io.disconnect(); } });
+  }, { threshold: 0.6 });
+  io.observe(s);
+  s.addEventListener('click', function () { // click Fig. 1 to replay
+    s.classList.remove('lw-go'); void s.offsetWidth; s.classList.add('lw-go');
+  });
+})();
+</script>
+<section style="background: #FFFFFF"><div style="max-width: 1200px; margin: 0 auto; padding: 128px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #566375">Feedback instrumentation for product teams</p>
+<h2 style="margin: 0; font-size: clamp(1.9rem, 3.4vw, 2.75rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; max-width: 40rem; color: #0A1520">Send your next preview link to real people.</h2>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 6px"><a href="/signup" style="text-decoration: none; background: #B22B24; color: #FFFFFF; border: 1px solid #B22B24; padding: 15px 24px; border-radius: 2px; font-size: 17px; font-weight: 500">Get started</a><a href="/contact" style="text-decoration: none; background: #FFFFFF; color: #0A1520; border: 1px solid #0A1520; padding: 15px 24px; border-radius: 2px; font-size: 17px; font-weight: 500">Book a demo</a></div>
+</div></section>
+<section aria-label="Get in touch" style="background: #FFFFFF; border-top: 1px solid #D3DAE2"><div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px"><p style="margin: 0; font-size: 17px; line-height: 1.5; color: #3A4656">Based in Massachusetts. Questions?</p><a href="mailto:hello@loftwire.dev" style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px; font-weight: 500; padding: 12px 0; color: #0A1520">hello@loftwire.dev</a></div></section>
+<footer style="background: #0A1520; color: #C2CBD6; border-top: 1px solid #1B2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 26px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px"><svg width="18" height="18" viewBox="0 0 100 100" aria-hidden="true"><path d="M44.5 7.8 L6 19 L6 81 L44.5 92.2 Z" fill="#EEF2F6"></path><path d="M55.5 7.8 L94 19 L94 81 L55.5 92.2 Z" fill="#C32F27"></path></svg><span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 15px; color: #EEF2F6; font-weight: 600; letter-spacing: -0.02em">Loftwire</span><span style="color: #8A97A8">Feedback instrumentation for product teams</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="/#how" style="color: #C2CBD6">How it works</a><a href="/docs" style="color: #C2CBD6">Docs</a><a href="/pricing" style="color: #C2CBD6">Pricing</a><a href="/about" style="color: #C2CBD6">About</a><a href="/contact" style="color: #C2CBD6">Contact</a><a href="/login" style="color: #C2CBD6">Log in</a></div>
+</div>
+</footer>
+</div>
+</body>
+</html>

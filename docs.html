@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docs: connect your coding agent · Loftwire</title>
+<meta name="description" content="Connect Claude Code, Cursor or any MCP client to your Loftwire study in three steps. Read-only, checked findings only, names masked.">
+<link rel="canonical" href="https://loftwire.dev/docs">
+<meta name="theme-color" content="#0A1520">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://loftwire.dev/docs">
+<meta property="og:title" content="Docs: connect your coding agent · Loftwire">
+<meta property="og:description" content="Connect Claude Code, Cursor or any MCP client to your Loftwire study in three steps. Read-only, checked findings only, names masked.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#0A1520}a:hover{opacity:0.8}
+</style>
+</head>
+<body>
+<div style="background-color: #FFFFFF; color: #0A1520; font-family: 'Space Grotesk', system-ui, sans-serif; min-height: 100vh">
+<header style="background: #0A1520; color: #EEF2F6">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #EEF2F6"><svg width="28" height="28" viewBox="0 0 100 100" aria-hidden="true"><path d="M44.5 7.8 L6 19 L6 81 L44.5 92.2 Z" fill="#EEF2F6"></path><path d="M55.5 7.8 L94 19 L94 81 L55.5 92.2 Z" fill="#C32F27"></path></svg><span style="font-size: 21px; font-weight: 600; letter-spacing: -0.03em">Loftwire</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase"><a href="/#how" style="color: #C2CBD6; text-decoration: none">How it works</a><a href="/docs" style="color: #EEF2F6; text-decoration: none; border-bottom: 1px solid #C32F27; padding-bottom: 2px">Docs</a><a href="/pricing" style="color: #C2CBD6; text-decoration: none">Pricing</a><a href="/about" style="color: #C2CBD6; text-decoration: none">About</a><a href="/contact" style="color: #EEF2F6; text-decoration: none; border: 1px solid #5A6B80; padding: 10px 14px; border-radius: 2px">Book a demo</a><a href="/signup" style="color: #0A1520; text-decoration: none; background: #EEF2F6; padding: 11px 16px; border-radius: 2px; font-weight: 600">Get started</a></nav>
+</div>
+</header>
+<div style="position: relative; overflow: hidden; background-color: #FFFFFF; border-bottom: 1px solid #E6EAEF">
+<img src="/images/glace-bay-receiving-room-1907.jpg" loading="lazy" decoding="async" alt="" aria-hidden="true" style="position: absolute; top: 0; right: 0; width: 62%; height: 100%; object-fit: cover; object-position: center 40%; filter: grayscale(1) contrast(1.15) blur(0.4px); opacity: 0.13; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%); mask-image: linear-gradient(90deg, transparent 0%, #000 45%)">
+<section style="position: relative; max-width: 1200px; margin: 0 auto; padding: 104px 24px 96px; display: flex; flex-direction: column; gap: 22px"><div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #566375">Docs · Coding agents</p><span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid #B22B24; border-radius: 2px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em; color: #B22B24"><span style="width: 7px; height: 7px; border-radius: 4px; background: #B22B24"></span>MCP live</span></div>
+<h1 style="margin: 0; font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 500; line-height: 1.04; letter-spacing: -0.035em; text-wrap: balance; max-width: 16ch">Connect your coding agent to your study.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.5; color: #3A4656; max-width: 40rem">Loftwire’s Model Context Protocol (MCP) server lets a coding agent such as Claude Code or Cursor read a study’s findings: the summary, findings with suggested fixes and quotes, and sessions. It’s included with every study.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 6px"><a href="/signup" style="text-decoration: none; background: #B22B24; color: #FFFFFF; border: 1px solid #B22B24; padding: 15px 24px; border-radius: 2px; font-size: 17px; font-weight: 500">Get started</a><a href="#setup" style="padding: 15px 8px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; font-weight: 500">Set up in three steps ↓</a></div></section></div>
+<div style="max-width: 1200px; margin: 0 auto; padding: 10px 24px 0; display: flex; justify-content: flex-end"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 8px; line-height: 1.5; letter-spacing: 0.04em; color: #C8D0D9; text-align: right; max-width: 34rem">Above: Marconi (left) waits as James A. Holmes listens for Clifden. Glace Bay, 1907 · Library and Archives Canada / PA-095413</p></div>
+<section id="setup" style="max-width: 1200px; margin: 0 auto; padding: 112px 24px 96px; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 16px"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #566375">Set up</p><h2 style="margin: 0; font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; color: #0A1520">Three steps, about two minutes.</h2></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 24px 56px; padding: 32px 0; border-top: 1px solid #0A1520; align-items: start" class="lw-step">
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; color: #566375">01</span><h3 style="margin: 0; font-size: 24px; font-weight: 500; letter-spacing: -0.02em">Make a key</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A4656">In your study, open MCP for coding agents and make a key. Make one per person, so you can revoke one without the others.</p></div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 16px"><div style="border: 1px solid #D3DAE2; border-radius: 2px; background: #FFFFFF; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; justify-content: space-between; gap: 12px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #566375"><span>Study · MCP for coding agents</span><span>sample</span></div>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #3A4656">Lets a coding agent read this study’s findings. Read-only, checked findings only, names masked. Make one key per person, so you can revoke one without the others.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0 0; border-top: 1px solid #E6EAEF"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: #0A1520">lw_mcp_••••••••3f9a · Dana</span><span style="display: inline-flex; gap: 8px"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; padding: 7px 10px; border: 1px solid #D3DAE2; border-radius: 2px; color: #566375">Revoke</span><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; padding: 7px 10px; border-radius: 2px; background: #0A1520; color: #EEF2F6">+ New key</span></span></div>
+</div></div></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 24px 56px; padding: 32px 0; border-top: 2px solid #B22B24; align-items: start" class="lw-step">
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; color: #566375">02</span><h3 style="margin: 0; font-size: 24px; font-weight: 500; letter-spacing: -0.02em">Paste this into your agent</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A4656">Copy the prompt, fill in your server URL and key, and paste it into Claude Code, Cursor or any agent that supports MCP. It sets up the connection for you.</p></div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 16px"><div style="background: #060C13; border-radius: 2px; overflow: hidden; min-width: 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px 8px 16px; border-bottom: 1px solid #1B2836; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.06em; color: #8A97A8"><span>Prompt for your coding agent</span><button type="button" data-copy="lw-prompt" style="font: inherit; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; background: transparent; color: #EEF2F6; border: 1px solid #5A6B80; border-radius: 2px; padding: 6px 10px; cursor: pointer">Copy</button></div>
+<pre id="lw-prompt" style="margin: 0; padding: 18px 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.75; color: #D6DEE7; white-space: pre-wrap; word-break: break-word">Connect to my Loftwire study over MCP.
+Server URL: <span style="color: #F08A5D">https://listen.loftwire.dev/api/mcp</span>
+Key: <span style="color: #F08A5D">[YOUR STUDY KEY]</span>
+Add it as an HTTP MCP server named "loftwire" and send the key as a Bearer token.
+Then list the newest findings, highest severity first.</pre></div><details style="border-top: 1px solid #E6EAEF; padding-top: 12px"><summary style="cursor: pointer; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; font-weight: 500">Prefer to set it up by hand?</summary>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 12px"><div style="background: #060C13; border-radius: 2px; overflow: hidden; min-width: 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px 8px 16px; border-bottom: 1px solid #1B2836; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.06em; color: #8A97A8"><span>Claude Code · terminal</span></div>
+<pre id="" style="margin: 0; padding: 18px 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.75; color: #D6DEE7; white-space: pre-wrap; word-break: break-word">claude mcp add --transport http loftwire <span style="color: #F08A5D">https://listen.loftwire.dev/api/mcp</span> --header "Authorization: Bearer <span style="color: #F08A5D">[YOUR STUDY KEY]</span>"</pre></div><div style="background: #060C13; border-radius: 2px; overflow: hidden; min-width: 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px 8px 16px; border-bottom: 1px solid #1B2836; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.06em; color: #8A97A8"><span>Cursor · .cursor/mcp.json</span></div>
+<pre id="" style="margin: 0; padding: 18px 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.75; color: #D6DEE7; white-space: pre-wrap; word-break: break-word">{
+  "mcpServers": {
+    "loftwire": {
+      "url": "<span style="color: #F08A5D">https://listen.loftwire.dev/api/mcp</span>",
+      "headers": { "Authorization": "Bearer <span style="color: #F08A5D">[YOUR STUDY KEY]</span>" }
+    }
+  }
+}</pre></div></div></details></div></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 24px 56px; padding: 32px 0; border-top: 1px solid #0A1520; align-items: start" class="lw-step">
+<div style="display: flex; flex-direction: column; gap: 10px; min-width: 0"><span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; color: #566375">03</span><h3 style="margin: 0; font-size: 24px; font-weight: 500; letter-spacing: -0.02em">Ask what’s new</h3><p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3A4656">Your agent can now read the study: the summary, each finding with its quote and suggested fix, and the sessions behind them. Ask in plain words.</p></div>
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 16px"><div style="display: flex; flex-direction: column; gap: 8px"><div style="padding: 12px 14px; border: 1px solid #D3DAE2; border-radius: 2px; font-size: 15px; line-height: 1.5; background: #FFFFFF">“What did testers struggle with in the latest release?”</div><div style="padding: 12px 14px; border: 1px solid #D3DAE2; border-radius: 2px; font-size: 15px; line-height: 1.5; background: #FFFFFF">“Open the highest-severity finding and suggest a fix.”</div><div style="padding: 12px 14px; border: 1px solid #D3DAE2; border-radius: 2px; font-size: 15px; line-height: 1.5; background: #FFFFFF">“Did the autosave change fix the hesitation near Save?”</div></div><div style="background: #060C13; border-radius: 2px; overflow: hidden; min-width: 0">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 8px 12px 8px 16px; border-bottom: 1px solid #1B2836; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; letter-spacing: 0.06em; color: #8A97A8"><span>What comes back · one finding</span></div>
+<pre id="" style="margin: 0; padding: 18px 20px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.75; color: #D6DEE7; white-space: pre-wrap; word-break: break-word">{
+  "title": "Testers expect the new editor to save automatically",
+  "severity": "medium",
+  "evidence": [{ "quote": "Wait, did that save?", "at": 112 }],
+  "suggested_fix": "Autosave drafts and show a Saved state next to the title.",
+  "link": "https://listen.loftwire.dev/…#t=112"
+}</pre></div></div></div>
+</section>
+<section style="background: #0A1520"><div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px"><p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: #8A97A8">Access</p><h2 style="margin: 0; font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; color: #EEF2F6">Your agent reads. Your team decides what ships.</h2></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px"><div style="padding-top: 18px; border-top: 1px solid #24344A; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em; color: #EEF2F6">Read-only</span><span style="font-size: 15px; line-height: 1.55; color: #C2CBD6">Your agent can read findings, the summary and sessions. It can’t change anything in Loftwire.</span></div><div style="padding-top: 18px; border-top: 1px solid #24344A; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em; color: #EEF2F6">Checked findings only</span><span style="font-size: 15px; line-height: 1.55; color: #C2CBD6">Only findings your team has checked reach the agent.</span></div><div style="padding-top: 18px; border-top: 1px solid #24344A; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em; color: #EEF2F6">Names masked</span><span style="font-size: 15px; line-height: 1.55; color: #C2CBD6">Tester names are masked in everything the agent reads.</span></div><div style="padding-top: 18px; border-top: 1px solid #24344A; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em; color: #EEF2F6">One key per person</span><span style="font-size: 15px; line-height: 1.55; color: #C2CBD6">Revoke one person’s key without touching anyone else’s.</span></div></div>
+</div></section>
+<section style="background: #FFFFFF; border-top: 1px solid #E6EAEF"><div style="max-width: 1200px; margin: 0 auto; padding: 120px 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 20px">
+<h2 style="margin: 0; font-size: clamp(1.75rem, 3vw, 2.5rem); font-weight: 500; line-height: 1.08; letter-spacing: -0.03em; text-wrap: balance; color: #0A1520">Point your agent at your next release.</h2><p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3A4656; max-width: 34rem">MCP comes with every study, self-serve or white-glove.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px"><a href="/signup" style="text-decoration: none; background: #B22B24; color: #FFFFFF; border: 1px solid #B22B24; padding: 15px 24px; border-radius: 2px; font-size: 17px; font-weight: 500">Get started</a><a href="/contact" style="text-decoration: none; background: #FFFFFF; color: #0A1520; border: 1px solid #0A1520; padding: 15px 24px; border-radius: 2px; font-size: 17px; font-weight: 500">Book a demo</a></div></div></section>
+<footer style="background: #0A1520; color: #C2CBD6; border-top: 1px solid #1B2836">
+<div style="max-width: 1200px; margin: 0 auto; padding: 26px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px"><svg width="18" height="18" viewBox="0 0 100 100" aria-hidden="true"><path d="M44.5 7.8 L6 19 L6 81 L44.5 92.2 Z" fill="#EEF2F6"></path><path d="M55.5 7.8 L94 19 L94 81 L55.5 92.2 Z" fill="#C32F27"></path></svg><span style="font-family: 'Space Grotesk', system-ui, sans-serif; font-size: 15px; color: #EEF2F6; font-weight: 600; letter-spacing: -0.02em">Loftwire</span><span style="color: #8A97A8">Feedback instrumentation for product teams</span></div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px"><a href="/#how" style="color: #C2CBD6">How it works</a><a href="/docs" style="color: #C2CBD6">Docs</a><a href="/pricing" style="color: #C2CBD6">Pricing</a><a href="/about" style="color: #C2CBD6">About</a><a href="/contact" style="color: #C2CBD6">Contact</a><a href="/login" style="color: #C2CBD6">Log in</a></div>
+</div>
+</footer>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest && e.target.closest('[data-copy]'); if (!b) return;
+  var el = document.getElementById(b.getAttribute('data-copy')); if (!el || !navigator.clipboard) return;
+  navigator.clipboard.writeText(el.innerText).then(function () { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1600); });
+});
+</script>
+<style>@media (max-width: 760px){.lw-step{grid-template-columns:minmax(0,1fr) !important}}</style>
+</div>
+</body>
+</html>
