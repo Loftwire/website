@@ -8,7 +8,7 @@
     },
     {
       "source": "/signup",
-      "destination": "/contact",
+      "destination": "https://listen.loftwire.dev/signup",
       "permanent": false
     },
     {
