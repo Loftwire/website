@@ -4,10 +4,10 @@ Read this before changing anything in this repo. It's the house rules for the Lo
 
 ## What this repo is
 
-- A static site: plain HTML with inline CSS, no build step, no framework. Vercel serves the repo root (`cleanUrls` on, so `/agents` serves `agents.html`). DNS is at Cloudflare.
-- Pages (v21, Dec 9): `index.html` (home), `docs.html` (/docs, connecting a coding agent over MCP), `pricing.html` (/pricing), `about.html` (/about, the name and the Marconi story), `contact.html` (/contact: three fields, emailed to hello@ through `api/contact.mjs` and Resend, then the booking page; needs `RESEND_API_KEY` as a Secret in Vercel, and falls back to the visitor's email app until then).
-- Redirects live in `vercel.json` (not `_redirects`, which Vercel ignores): `/agents` → `/docs`; `/signup` → `/contact` until self-serve sign-up exists; `/login` → the client portal's sign-in page. Change those destinations there.
-- The MCP server URL shown on the home and docs pages is `https://listen.loftwire.dev/api/mcp`. Keys stay as the placeholder `[YOUR STUDY KEY]`; never put a real key on the site.
+- A static site: plain HTML with inline CSS, no build step, no framework. Vercel serves the repo root (`cleanUrls` on, so `/about` serves `about.html`). DNS is at Cloudflare.
+- Pages (v21, Dec 9): `index.html` (home), `agents.html` (/agents, a short public page for coding agents; setup steps are in the portal), `pricing.html` (/pricing), `about.html` (/about, the name and the Marconi story), `contact.html` (/contact: three fields, emailed to hello@ through `api/contact.mjs` and Resend, then the booking page; needs `RESEND_API_KEY` as a Secret in Vercel, and falls back to the visitor's email app until then).
+- Redirects live in `vercel.json` (not `_redirects`, which Vercel ignores): `/docs` → `/agents`; `/signup` → `/contact` until self-serve sign-up exists; `/login` → the client portal's sign-in page. Change those destinations there.
+- Setup details (the MCP server address, key format, agent prompt, finding format) stay off the public site; the portal's Coding agents tab covers them. Never put a key on the site.
 - `images/` holds the archival photos; `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` and `icon-512.png` are the site icons.
 - Pushing to `main` deploys loftwire.dev. Any other branch gets a Vercel preview link.
 

@@ -1,8 +1,20 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/agents", "destination": "/docs", "permanent": true },
-    { "source": "/signup", "destination": "/contact", "permanent": false },
-    { "source": "/login", "destination": "https://listen.loftwire.dev/c/login", "permanent": false }
+    {
+      "source": "/docs",
+      "destination": "/agents",
+      "permanent": true
+    },
+    {
+      "source": "/signup",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/login",
+      "destination": "https://listen.loftwire.dev/c/login",
+      "permanent": false
+    }
   ]
 }

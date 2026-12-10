@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For coding agents · Loftwire</title>
+<meta name="description" content="Connect Claude Code to your Loftwire study in about two minutes. Read-only, names masked, and you decide what reaches the agent.">
+<link rel="canonical" href="https://loftwire.dev/agents">
+<meta name="theme-color" content="#0A1520">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://loftwire.dev/agents">
+<meta property="og:title" content="For coding agents · Loftwire">
+<meta property="og:description" content="Connect Claude Code to your Loftwire study in about two minutes. Read-only, names masked, and you decide what reaches the agent.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{opacity:0.85}
+</style>
+</head>
+<body>
+<style>
+.lw,.lw [data-theme="dark"]{--bg:#0A1520;--bg2:#0D1A27;--panel:#111F2E;--panel2:#0E1A27;--line:#1E2E41;--line2:#2A3D54;--text:#EEF2F6;--body:#C2CBD6;--muted:#8A97A8;--faint:#5E6E82;--accent:#C32F27;--accentText:#E0574F;--btn:#EEF2F6;--btnText:#0A1520;--ghost:#2A3D54;--chip:#132233;--grid:rgba(138,151,168,0.10);--glow:rgba(195,47,39,0.16);--shadow:0 40px 80px rgba(0,0,0,0.45);--photo:0.10;--high:#E0574F;--med:#D99A3A;--low:#6F8FB0;--ok:#4FB286}
+.lw{background:var(--bg);color:var(--text);font-family:'Space Grotesk',system-ui,sans-serif;min-height:100vh;transition:background .3s,color .3s}
+.lw[data-theme="light"],.lw [data-theme="light"]{--bg:#FFFFFF;--bg2:#F5F7F9;--panel:#FFFFFF;--panel2:#F7F9FB;--line:#E3E8EE;--line2:#D3DAE2;--text:#0A1520;--body:#3A4656;--muted:#566375;--faint:#8A97A8;--accent:#B22B24;--accentText:#B22B24;--btn:#0A1520;--btnText:#FFFFFF;--ghost:#D3DAE2;--chip:#F1F4F7;--grid:rgba(10,21,32,0.06);--glow:rgba(178,43,36,0.08);--shadow:0 30px 60px rgba(10,21,32,0.14);--photo:0.07;--high:#B22B24;--med:#9A5B06;--low:#3E6A93;--ok:#1E7A52}
+.lw [data-theme]{color:var(--text)}.lw section[data-theme],.lw footer[data-theme]{background:var(--bg)}.lw.mixed [data-theme-toggle]{display:none}
+.lw.night[data-theme="dark"],.lw.night[data-theme="dark"] [data-theme="dark"]{--bg:#060C13;--bg2:#09111A;--panel:#0C1621;--panel2:#09121B;--line:#17222E;--line2:#22303F;--chip:#0E1924;--ghost:#22303F;--shadow:0 40px 80px rgba(0,0,0,0.6);--photo:0.09}
+.lw a{color:inherit}.lw a:hover{opacity:.85}
+.lw .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.lw .mono{font-family:'JetBrains Mono',ui-monospace,monospace}
+.lw .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:13px 20px;border-radius:8px;font-size:16px;font-weight:500;border:1px solid transparent;line-height:1.2}
+.lw .btn-primary{background:var(--accent);color:#FFFFFF}
+.lw .btn-ghost{border-color:var(--ghost);color:var(--text)}
+.lw .btn-solid{background:var(--btn);color:var(--btnText)}
+.lw .chip{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--chip);color:var(--text);font:inherit;font-size:14px;cursor:pointer}
+.lw .h2{margin:0;font-size:clamp(2rem,4vw,3.25rem);font-weight:500;line-height:1.06;letter-spacing:-0.035em;text-wrap:balance}
+.lw .h2 span{color:var(--faint)}
+.lw .label{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.lw .card{background:var(--panel);border:1px solid var(--line);border-radius:12px}
+.lw .sev{display:inline-flex;align-items:center;gap:6px;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.lw .sev i{width:7px;height:7px;border-radius:4px;display:inline-block}
+.lw .tbl-row{display:grid;grid-template-columns:86px minmax(0,1fr) 92px 64px 62px;gap:12px;align-items:center;padding:11px 16px;border-top:1px solid var(--line);font-size:13px}
+.lw .split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.lw .step{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.15fr);gap:32px 64px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.lw .num{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.08em;color:var(--muted);display:flex;align-items:center;gap:12px}.lw .num::after{content:"";flex:0 0 40px;height:1px;background:var(--line2)}
+.lw .toggle{width:36px;height:36px;border-radius:8px;border:1px solid var(--ghost);background:transparent;color:var(--text);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.lw .toggle .sun{display:none}.lw[data-theme="light"] .toggle .sun{display:block}.lw[data-theme="light"] .toggle .moon{display:none}
+.lw .credit{position:absolute;right:24px;bottom:14px;margin:0;font-family:'JetBrains Mono',ui-monospace,monospace;font-size:7.5px;letter-spacing:.04em;color:var(--faint);opacity:.5}
+.lw .photo{filter:grayscale(1) contrast(1.12) brightness(0.95)}
+.lw .tint{position:absolute;inset:0;background:#2C5A8A;mix-blend-mode:color;opacity:.32}
+@media (max-width:900px){.lw .split,.lw .step{grid-template-columns:minmax(0,1fr)}.lw .sidebar{display:none !important}.lw .hide-m{display:none !important}.lw .tbl-row{grid-template-columns:76px minmax(0,1fr) 56px}.lw .nav-links{display:none !important}.lw .frame-body{grid-template-columns:minmax(0,1fr) !important}.lw .float{position:relative !important;right:auto !important;bottom:auto !important;margin:16px auto 0;width:auto !important}}
+
+.lw .field{font:inherit;font-size:15px;padding:12px 14px;border:1px solid var(--line2);border-radius:8px;color:var(--text);background:var(--panel2);width:100%;box-sizing:border-box}
+.lw .field::placeholder{color:var(--faint)}
+</style>
+<div class="lw night" data-theme="dark">
+<script>(function(){try{var t=localStorage.getItem("lw-theme");if(t)document.currentScript.parentNode.setAttribute("data-theme",t);}catch(e){}})();</script>
+<header  style="position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line)">
+<div class="wrap" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px">
+<a href="/" style="display: flex; align-items: center; gap: 10px; text-decoration: none"><svg width="26" height="26" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 L8 20 L8 80 L50 94 L92 80 L92 20 Z M8 20 H92 M8 80 H92" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"></path><path d="M50 6 V94" stroke="var(--accent)" stroke-width="7" stroke-linecap="round"></path></svg><span style="font-size: 20px; font-weight: 600; letter-spacing: -0.03em">Loftwire</span></a>
+<nav aria-label="Main" class="nav-links" style="display: flex; gap: 28px; font-size: 14px; color: var(--body)"><a href="/#how" style="text-decoration: none">How it works</a><a href="/agents" style="text-decoration: none; color: var(--text); border-bottom: 1px solid var(--accent); padding-bottom: 2px">Agents</a><a href="/pricing" style="text-decoration: none">Pricing</a><a href="/about" style="text-decoration: none">About</a></nav>
+<div style="display: flex; align-items: center; gap: 10px"><button type="button" class="toggle" data-theme-toggle aria-label="Switch between light and dark"><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button><a href="/login" class="hide-m" style="font-size: 14px; text-decoration: none; color: var(--body); padding: 0 6px">Log in</a><a href="/contact" class="btn btn-ghost hide-m" style="padding: 9px 14px; font-size: 14px">Book a demo</a><a href="/signup" class="btn btn-solid" style="padding: 9px 14px; font-size: 14px">Get started</a></div>
+</div></header>
+<section style="position: relative; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; inset: 0; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 55%); mask-image: linear-gradient(90deg, transparent 0%, #000 55%)"><img src="/images/glace-bay-receiving-room-1907.jpg" loading="lazy" decoding="async" alt="" class="photo" style="position: absolute; top: 0; right: 0; width: 62%; height: 100%; object-fit: cover; object-position: center 40%; opacity: var(--photo)"></div>
+<div class="wrap" style="position: relative; padding-top: 128px; padding-bottom: 128px; display: flex; flex-direction: column; gap: 24px">
+<p class="label" style="margin: 0">For coding agents</p>
+<h1 style="margin: 0; font-size: clamp(2.75rem, 6vw, 5rem); font-weight: 500; line-height: 1.0; letter-spacing: -0.045em; text-wrap: balance; max-width: 14ch">Connect Claude Code to your study.</h1>
+<p style="margin: 0; font-size: clamp(1.125rem, 1.6vw, 1.3rem); line-height: 1.5; color: var(--body); max-width: 36rem">It takes about two minutes. Your coding agent reads the study’s findings over the Model Context Protocol (MCP), and setup steps are in your portal.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center"><a href="/contact" class="btn btn-primary">Book a demo</a><a href="/login" class="mono" style="font-size: 14px; padding: 12px 8px">Log in to your portal →</a></div>
+<p class="credit">Behind: Marconi (left) waits as James A. Holmes listens for Clifden. Glace Bay, 1907 · Library and Archives Canada / PA-095413</p>
+</div></section>
+<section style="background: var(--bg2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line)"><div class="wrap" style="padding-top: 112px; padding-bottom: 112px; display: flex; flex-direction: column; gap: 48px">
+<div class="split"><h2 class="h2">Your agent reads. <span>Your team decides what ships.</span></h2><p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--body); max-width: 30rem; justify-self: end">Findings arrive structured, so your agent can act on them, with your direction and control.</p></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 20px" class="split-2"><div class="card" style="overflow: hidden; box-shadow: var(--shadow); min-width: 0">
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel2)"><span style="display: flex; gap: 6px"><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i></span><span class="mono" style="font-size: 12px; color: var(--muted)">Claude Code</span></div>
+<div style="padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="align-self: flex-end; max-width: 80%; padding: 12px 16px; border-radius: 12px 12px 4px 12px; background: var(--chip); border: 1px solid var(--line2); font-size: 15px">What did testers struggle with in the new onboarding?</div>
+<div style="max-width: 88%; padding: 14px 18px; border-radius: 12px 12px 12px 4px; border: 1px solid var(--line2); font-size: 15px; line-height: 1.6; color: var(--body)">Two high-severity findings from 6 testers. The biggest: five couldn’t find where to connect their data. Want me to move “Connect a data source” to the top of setup and fix it?</div>
+</div></div><div style="display: flex; flex-direction: column; gap: 12px"><div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 8px; border-color: var(--accent)"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em">You’re in control</span><span style="font-size: 15px; line-height: 1.55; color: var(--muted)">You decide what reaches the agent.</span></div><div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em">Read-only</span><span style="font-size: 15px; line-height: 1.55; color: var(--muted)">Your agent reads findings. It can’t change anything.</span></div><div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em">Names masked</span><span style="font-size: 15px; line-height: 1.55; color: var(--muted)">Tester names never reach the agent.</span></div></div></div>
+</div></section>
+<section style="position: relative; overflow: hidden"><div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 50% 70% at 50% 100%, var(--glow), transparent 70%)"></div><div class="wrap" style="position: relative; padding-top: 136px; padding-bottom: 136px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+<h2 class="h2" style="max-width: 18ch">Point your agent at your next release.</h2><p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--body)">MCP comes with every study, self-serve or white-glove.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px"><a href="/contact" class="btn btn-primary">Book a demo</a></div></div></section>
+<footer  style="border-top: 1px solid var(--line); background: var(--bg2)"><div class="wrap" style="padding-top: 64px; padding-bottom: 32px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px"><span style="display: flex; align-items: center; gap: 10px"><svg width="26" height="26" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 6 L8 20 L8 80 L50 94 L92 80 L92 20 Z M8 20 H92 M8 80 H92" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"></path><path d="M50 6 V94" stroke="var(--accent)" stroke-width="7" stroke-linecap="round"></path></svg><span style="font-size: 18px; font-weight: 600; letter-spacing: -0.03em">Loftwire</span></span><span style="font-size: 14px; line-height: 1.5; color: var(--muted); max-width: 18rem">Feedback instrumentation for product teams and their coding agents.</span><a href="mailto:hello@loftwire.dev" class="mono" style="font-size: 13px; color: var(--body)">hello@loftwire.dev</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; color: var(--text)">Product</span><a href="/#how" style="font-size: 14px; color: var(--muted); text-decoration: none">How it works</a><a href="/pricing" style="font-size: 14px; color: var(--muted); text-decoration: none">Pricing</a><a href="/agents" style="font-size: 14px; color: var(--muted); text-decoration: none">For coding agents</a></div><div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; color: var(--text)">Company</span><a href="/about" style="font-size: 14px; color: var(--muted); text-decoration: none">About</a><a href="/contact" style="font-size: 14px; color: var(--muted); text-decoration: none">Contact</a><a href="/contact" style="font-size: 14px; color: var(--muted); text-decoration: none">Book a demo</a></div><div style="display: flex; flex-direction: column; gap: 10px"><span style="font-size: 14px; color: var(--text)">Account</span><a href="/signup" style="font-size: 14px; color: var(--muted); text-decoration: none">Get started</a><a href="/login" style="font-size: 14px; color: var(--muted); text-decoration: none">Log in</a></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--faint)"><span>© 2026 Loftwire · Massachusetts</span><button type="button" class="toggle" data-theme-toggle aria-label="Switch between light and dark"><svg class="moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"></path></svg><svg class="sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></button></div>
+</div></footer>
+</div>
+<script>
+(function () {
+  var roots = Array.prototype.slice.call(document.querySelectorAll('.lw'));
+  if (!roots.length) return;
+  var root = roots[0];
+  var mixed = root.classList.contains('mixed');
+  function setAll(t) { roots.forEach(function (r) { r.setAttribute('data-theme', t); }); }
+  try { var saved = localStorage.getItem('lw-theme'); if (saved && !mixed) setAll(saved); } catch (e) {}
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-theme-toggle]');
+    if (t) {
+      var next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      setAll(next);
+      try { localStorage.setItem('lw-theme', next); } catch (err) {}
+      return;
+    }
+    var c = e.target.closest && e.target.closest('[data-copy-text]');
+    if (c && navigator.clipboard) {
+      var label = c.querySelector('span'); var old = label ? label.textContent : '';
+      navigator.clipboard.writeText(c.getAttribute('data-copy-text')).then(function () { if (label) { label.textContent = 'Copied'; setTimeout(function () { label.textContent = old; }, 1600); } });
+    }
+  });
+})();
+</script>
+<style>@media (max-width:900px){.lw .split-2{grid-template-columns:minmax(0,1fr) !important}.lw .split > *{justify-self:start !important}}</style>
+</body>
+</html>
