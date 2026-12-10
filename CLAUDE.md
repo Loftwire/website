@@ -6,7 +6,7 @@ Read this before changing anything in this repo. It's the house rules for the Lo
 
 - A static site: plain HTML with inline CSS, no build step, no framework. Vercel serves the repo root (`cleanUrls` on, so `/about` serves `about.html`). DNS is at Cloudflare.
 - Pages (v21, Dec 9): `index.html` (home), `agents.html` (/agents, a short public page for coding agents; setup steps are in the portal), `pricing.html` (/pricing), `about.html` (/about, the name and the Marconi story), `contact.html` (/contact: three fields, emailed to hello@ through `api/contact.mjs` and Resend, then the booking page; needs `RESEND_API_KEY` as a Secret in Vercel, and falls back to the visitor's email app until then).
-- Redirects live in `vercel.json` (not `_redirects`, which Vercel ignores): `/docs` → `/agents`; `/signup` → `/contact` until self-serve sign-up exists; `/login` → the client portal's sign-in page. Change those destinations there.
+- Redirects live in `vercel.json` (not `_redirects`, which Vercel ignores): `/docs` → `/agents`; `/signup` → the app's sign-up page (`https://listen.loftwire.dev/signup`, Free plan, live Dec 10); `/login` → the client portal's sign-in page. Change those destinations there.
 - Setup details (the MCP server address, key format, agent prompt, finding format) stay off the public site; the portal's Coding agents tab covers them. Never put a key on the site.
 - `images/` holds the archival photos; `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` and `icon-512.png` are the site icons.
 - Pushing to `main` deploys loftwire.dev. Any other branch gets a Vercel preview link.
