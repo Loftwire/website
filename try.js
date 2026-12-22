@@ -4,7 +4,7 @@
 // Outside the US, or when the month's try-outs are used up, the button gives way to a line and Book a demo.
 (function () {
   var APP = "https://listen.loftwire.dev";
-  var KEY = "[TRY_KEY]"; // the Try Loftwire study's public key (pk_…), from Admin → the study → Embed on your site
+  var KEY = "pk_j6d7VvhyKG88Pu8vTFt3"; // the Try Loftwire study's public key, from Admin → the study → Testers → Embed on your site
   var buttons = document.querySelectorAll("[data-try]");
   if (!buttons.length) return;
   var ready = /^pk_[A-Za-z0-9_-]{10,40}$/.test(KEY);
