@@ -8,6 +8,11 @@
   var buttons = document.querySelectorAll("[data-try]");
   if (!buttons.length) return;
   var ready = /^pk_[A-Za-z0-9_-]{10,40}$/.test(KEY);
+  // Recording a tab needs Chrome or Edge on a computer; Safari and Firefox can't share one tab, and Safari blocks the
+  // window opening after a short wait. Elsewhere the button says so instead of starting something that won't work.
+  var ua = navigator.userAgentData;
+  var chromium = !!(ua && ua.brands && ua.brands.some(function (b) { return /Chromium/.test(b.brand); }) && !ua.mobile);
+  var BROWSER = "The live try-out works in Chrome or Edge on a computer for now. Book a demo and we'll walk you through it.";
   var config = null;
   var loading = null;
 
@@ -28,7 +33,7 @@
     }));
   }
   function usable(c) { return !!(c && c.ok && c.tryout && c.tryout.available); }
-  function prime() { check().then(function (c) { if (usable(c)) load(); }); }
+  function prime() { if (!chromium) return; check().then(function (c) { if (usable(c)) load(); }); }
   function unavailable(btn, c) {
     var line = document.createElement("span");
     line.className = "try-note";
@@ -39,6 +44,7 @@
     ["pointerenter", "focus", "touchstart"].forEach(function (ev) { btn.addEventListener(ev, prime, { once: true, passive: true }); });
     btn.addEventListener("click", function (e) {
       e.preventDefault();
+      if (!chromium) return unavailable(btn, { tryout: { unavailable: BROWSER } });
       check().then(function (c) {
         if (!usable(c)) return unavailable(btn, c);
         load().then(function () { if (window.loftwire && window.loftwire.open) window.loftwire.open(); }).catch(function () { unavailable(btn, null); });
