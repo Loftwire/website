@@ -37,6 +37,7 @@ a{color:inherit}a:hover{opacity:0.85}
 .lw .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:13px 20px;border-radius:8px;font-size:16px;font-weight:500;border:1px solid transparent;line-height:1.2}
 .lw .btn-primary{background:var(--accent);color:#FFFFFF}
 .lw .btn-ghost{border-color:var(--ghost);color:var(--text)}
+.lw .try-note{font-size:14px;line-height:1.4;color:var(--muted);align-self:center;max-width:22rem}
 .lw .btn-solid{background:var(--btn);color:var(--btnText)}
 .lw .chip{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:999px;border:1px solid var(--line2);background:var(--chip);color:var(--text);font:inherit;font-size:14px;cursor:pointer}
 .lw .h2{margin:0;font-size:clamp(2rem,4vw,3.25rem);font-weight:500;line-height:1.06;letter-spacing:-0.035em;text-wrap:balance}
@@ -71,7 +72,7 @@ a{color:inherit}a:hover{opacity:0.85}
 <h1 style="margin: 0; font-size: clamp(3.25rem, 8vw, 6.5rem); font-weight: 500; line-height: 0.98; letter-spacing: -0.05em; max-width: 12ch">Clear signal as you build.</h1>
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 28px 48px; margin-top: 32px">
 <p style="margin: 0; font-size: clamp(1.125rem, 1.6vw, 1.3rem); line-height: 1.5; color: var(--body); max-width: 34rem">Loftwire listens and loops. Real people try your preview link and think out loud. Their human reactions, caught in the moment, become findings for your team and your coding agent, so you can fix it and send the link again.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="/signup" class="btn btn-primary">Get started</a><a href="/contact" class="btn btn-ghost">Book a demo</a></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px"><a href="/signup" class="btn btn-primary">Get started</a><a href="/contact" class="btn btn-ghost">Book a demo</a><a href="/contact" class="btn btn-ghost" data-try>Try it on this site</a></div>
 </div>
 <div style="position: relative; margin-top: 64px">
 <div aria-hidden="true" style="position: absolute; inset: -60px -40px; background: radial-gradient(ellipse 50% 60% at 50% 40%, var(--glow), transparent 70%); pointer-events: none"></div>
@@ -172,5 +173,6 @@ a{color:inherit}a:hover{opacity:0.85}
 })();
 </script>
 <style>@media (max-width:900px){.lw .split-2{grid-template-columns:minmax(0,1fr) !important}.lw .split > *{justify-self:start !important}}</style>
+<script src="/try.js" defer></script>
 </body>
 </html>
