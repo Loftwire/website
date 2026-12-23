@@ -58,6 +58,15 @@ a{color:inherit}a:hover{opacity:0.85}
 
 .lw .field{font:inherit;font-size:15px;padding:12px 14px;border:1px solid var(--line2);border-radius:8px;color:var(--text);background:var(--panel2);width:100%;box-sizing:border-box}
 .lw .field::placeholder{color:var(--faint)}
+/* Dec 23: as on the home page. The prompt types out once, as if into your agent, and its caret keeps blinking; the
+   closing glow breathes. Nothing moves with reduced motion; without the script the full prompt shows. */
+@media (prefers-reduced-motion:no-preference){
+.breathe{animation:lwBreathe 7s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes lwBreathe{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+[data-live].lv-wait{visibility:hidden}
+.lv-caret{display:inline-block;width:2px;height:1em;margin-left:3px;vertical-align:-3px;background:var(--accent);animation:lwBlink 1s steps(1) infinite}
+@keyframes lwBlink{50%{opacity:0}}
+}
 </style>
 <div class="lw night" data-theme="dark">
 <script>(function(){try{var t=localStorage.getItem("lw-theme");if(t)document.currentScript.parentNode.setAttribute("data-theme",t);}catch(e){}})();</script>
@@ -84,11 +93,11 @@ a{color:inherit}a:hover{opacity:0.85}
 <div class="split"><h2 class="h2">What you’d ask your agent. <span>One sentence, once it’s connected.</span></h2><div style="justify-self: end; display: flex; flex-direction: column; gap: 12px"><div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 8px; border-color: var(--accent)"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em">You’re in control</span><span style="font-size: 15px; line-height: 1.55; color: var(--muted)">You decide what reaches the agent.</span></div><div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em">Reads by default</span><span style="font-size: 15px; line-height: 1.55; color: var(--muted)">Your agent reads findings here and can mark fixes if you allow it. The fixes happen in your code, with your approval.</span></div><div class="card" style="padding: 22px; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 19px; font-weight: 500; letter-spacing: -0.02em">Names masked</span><span style="font-size: 15px; line-height: 1.55; color: var(--muted)">Tester names never reach the agent.</span></div></div></div>
 <div class="card" style="overflow: hidden; box-shadow: var(--shadow); max-width: 860px">
 <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel2)"><span class="mono" style="font-size: 12px; color: var(--muted)">Ask your agent</span><button type="button" class="chip" style="padding: 6px 12px; font-size: 13px" data-copy-text="Look at the open findings from my Loftwire study. Fix the high-severity ones on a branch, open a pull request, and tell me what you changed."><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"></rect><path d="M5 15V5a2 2 0 0 1 2-2h10"></path></svg><span>Copy</span></button></div>
-<p style="margin: 0; padding: 26px 28px; font-size: clamp(1.125rem, 1.8vw, 1.375rem); line-height: 1.55">“Look at the open findings from my Loftwire study. Fix the high-severity ones on a branch, open a pull request, and tell me what you changed.”</p>
+<p data-live="type" style="margin: 0; padding: 26px 28px; font-size: clamp(1.125rem, 1.8vw, 1.375rem); line-height: 1.55">“Look at the open findings from my Loftwire study. Fix the high-severity ones on a branch, open a pull request, and tell me what you changed.”</p>
 </div>
 <p style="margin: -24px 0 0; font-size: 14px; color: var(--muted)">Connect your agent from the Coding agents tab in your portal. It takes about two minutes.</p>
 </div></section>
-<section style="position: relative; overflow: hidden; border-top: 1px solid var(--line)"><div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 50% 70% at 50% 100%, var(--glow), transparent 70%)"></div><div class="wrap" style="position: relative; padding-top: 136px; padding-bottom: 136px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+<section style="position: relative; overflow: hidden; border-top: 1px solid var(--line)"><div aria-hidden="true" class="breathe" style="position: absolute; inset: 0; background: radial-gradient(ellipse 50% 70% at 50% 100%, var(--glow), transparent 70%)"></div><div class="wrap" style="position: relative; padding-top: 136px; padding-bottom: 136px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
 <h2 class="h2" style="max-width: 18ch">Point your agent at your next release.</h2><p style="margin: 0; font-size: 17px; line-height: 1.6; color: var(--body)">MCP comes with every plan, including Free.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px"><a href="/signup" class="btn btn-primary">Get started</a><a href="/contact" class="btn btn-ghost">Book a demo</a></div></div></section>
 <footer  style="border-top: 1px solid var(--line); background: var(--bg2)"><div class="wrap" style="padding-top: 64px; padding-bottom: 32px">
@@ -124,5 +133,22 @@ a{color:inherit}a:hover{opacity:0.85}
 })();
 </script>
 <style>@media (max-width:900px){.lw .split-2{grid-template-columns:minmax(0,1fr) !important}.lw .split > *{justify-self:start !important}}</style>
+<script>
+/* Dec 23: type the prompt once when it scrolls into view (skipped with reduced motion). */
+(function(){
+  if (!window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+  [].slice.call(document.querySelectorAll('[data-live="type"]')).forEach(function(el){
+    var full = el.textContent; el.setAttribute("aria-label", full); el.classList.add("lv-wait");
+    var io = new IntersectionObserver(function(es){ if (!es[0].isIntersecting) return; io.disconnect();
+      el.style.minHeight = el.offsetHeight + "px";
+      var out = document.createElement("span"), caret = document.createElement("span");
+      out.setAttribute("aria-hidden", "true"); caret.className = "lv-caret"; caret.setAttribute("aria-hidden", "true");
+      el.textContent = ""; el.appendChild(out); el.appendChild(caret); el.classList.remove("lv-wait");
+      var n = 0; setTimeout(function tick(){ out.textContent = full.slice(0, ++n); if (n < full.length) setTimeout(tick, full.charAt(n - 1) === " " ? 60 : 22 + Math.random() * 34); }, 400);
+    }, { threshold: 0.6 });
+    io.observe(el);
+  });
+})();
+</script>
 </body>
 </html>
