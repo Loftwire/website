@@ -67,6 +67,11 @@ a{color:inherit}a:hover{opacity:0.85}
 .lv-on.lv-wave i{animation:lwWave 1.1s ease-in-out infinite;transform-origin:50% 50%}
 .lv-wave i:nth-child(3n){animation-delay:-.35s}.lv-wave i:nth-child(3n+1){animation-delay:-.7s}.lv-wave i:nth-child(4n){animation-duration:.9s}
 @keyframes lwWave{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.35)}}
+.hm-go .hm i{position:relative;overflow:hidden}
+.hm-go .hm i::after{content:"";position:absolute;inset:0;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(238,242,246,.10),transparent);animation:lwSheen 1.6s ease-in-out .2s 1 both}
+@keyframes lwSheen{to{transform:translateX(100%)}}
+.hm-hit{animation:lwHit 1.4s ease-out 2 both}
+@keyframes lwHit{0%{box-shadow:0 0 0 0 rgba(195,47,39,.4);color:var(--text)}100%{box-shadow:0 0 0 14px rgba(195,47,39,0);color:var(--muted)}}
 [data-live].lv-wait{visibility:hidden}
 [data-live="after"].lv-fade{animation:lwLate .6s ease-out both}
 @keyframes lwLate{0%{opacity:0}100%{opacity:1}}
@@ -94,16 +99,16 @@ a{color:inherit}a:hover{opacity:0.85}
 <div style="position: relative; margin-top: 64px">
 <div aria-hidden="true" style="position: absolute; inset: -60px -40px; background: radial-gradient(ellipse 50% 60% at 50% 40%, var(--glow), transparent 70%); pointer-events: none"></div>
 <div class="card hm" style="position: relative; overflow: hidden; box-shadow: var(--shadow); border-color: var(--line2)">
-<div style="display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel2)"><span style="display: flex; gap: 6px"><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i></span><span style="display: inline-flex; align-items: center; gap: 8px; margin-left: auto; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line2)"><i class="hm-dot" style="width: 7px; height: 7px; border-radius: 4px; background: var(--accent); display: inline-block"></i><span class="mono" style="font-size: 11px; color: var(--muted)">Recording · Tester 3</span></span></div>
+<div style="display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel2)"><span style="display: flex; gap: 6px"><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i></span><span style="display: inline-flex; align-items: center; gap: 8px; margin-left: auto; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line2)"><i class="hm-dot" style="width: 7px; height: 7px; border-radius: 4px; background: var(--accent); display: inline-block"></i><span class="mono" style="font-size: 11px; color: var(--muted)">Recording · Tester 3 · <span class="hm-time">0:48</span></span></span></div>
 <div aria-hidden="true" style="display: grid; grid-template-columns: 22% minmax(0, 1fr); height: 380px">
 <div style="border-right: 1px solid var(--line); padding: 24px 18px; display: flex; flex-direction: column; gap: 12px; background: var(--panel2)"><i style="height: 8px; width: 70%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 8px; width: 55%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 8px; width: 80%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 8px; width: 45%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 8px; width: 60%; border-radius: 4px; background: var(--line2); display: block"></i></div>
-<div style="position: relative; padding: 36px 40px; display: flex; flex-direction: column; gap: 14px"><i style="height: 16px; width: 38%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 9px; width: 88%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 72%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 80%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 64%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 76%; border-radius: 4px; background: var(--line); display: block"></i><span style="align-self: flex-start; margin-top: 10px; font-size: 14px; padding: 10px 14px; border: 1.5px dashed var(--accent); border-radius: 6px; color: var(--muted)">Connect a data source</span>
-<svg width="22" height="26" viewBox="0 0 22 26" style="position: absolute; left: 230px; top: 262px"><path d="M2 2 L2 21 L7 16 L11 24 L14 22.5 L10 15 L17 15 Z" fill="var(--text)" stroke="var(--bg)" stroke-width="1.5" stroke-linejoin="round"></path></svg></div>
+<div style="position: relative; padding: 36px 40px; display: flex; flex-direction: column; gap: 14px"><i style="height: 16px; width: 38%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 9px; width: 88%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 72%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 80%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 64%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 76%; border-radius: 4px; background: var(--line); display: block"></i><span class="hm-target" style="align-self: flex-start; margin-top: 10px; font-size: 14px; padding: 10px 14px; border: 1.5px dashed var(--accent); border-radius: 6px; color: var(--muted)">Connect a data source</span>
+</div>
 </div></div>
 <div class="card float" style="position: absolute; right: -28px; bottom: -44px; width: 400px; padding: 20px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow); border-color: var(--line2)">
 <span class="mono" style="font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--accentText)">Finding · linked to 0:48</span>
 <div style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3">Testers can’t find where to connect their data</div>
-<div data-live="type" style="font-size: 15px; line-height: 1.45; color: var(--body)">“Where do I actually plug my data in?”</div>
+<div data-live="type" data-cue="hm" style="font-size: 15px; line-height: 1.45; color: var(--body)">“Where do I actually plug my data in?”</div>
 <div data-live="after" style="font-size: 13px; line-height: 1.5; color: var(--muted); padding-top: 10px; border-top: 1px solid var(--line)"><span style="color: var(--text)">Suggested fix:</span> move “Connect a data source” first and open it by default.</div>
 <div class="mono" data-live="after" style="font-size: 11px; color: var(--accentText)">→ Slack · report page · your coding agent</div>
 </div></div>
@@ -214,6 +219,16 @@ a{color:inherit}a:hover{opacity:0.85}
       el.appendChild(caret); var n = 0;
       (function tick(){ out.textContent = full.slice(0, ++n); if (n < full.length) setTimeout(tick, full.charAt(n - 1) === " " ? 70 : 34 + Math.random() * 40); else { setTimeout(function(){ caret.remove(); }, 900); done(el); } })();
     }
+  }
+  // Hero: the clock runs 0:41 → 0:48; at 0:48 the button flashes and the tester's quote types (the finding's moment).
+  var clock = document.querySelector(".hm-time"), target = document.querySelector(".hm-target");
+  var cue = document.querySelector('[data-cue="hm"]');
+  if (clock && cue) {
+    var t = 41; clock.textContent = "0:41";
+    var fmt = function(x){ return Math.floor(x / 60) + ":" + ("0" + (x % 60)).slice(-2); };
+    var iv = setInterval(function(){ t++; clock.textContent = fmt(t); if (t >= 48) { clearInterval(iv); if (target) target.classList.add("hm-hit"); setTimeout(function(){ play(cue); }, 400);
+      var live = setInterval(function(){ t++; clock.textContent = fmt(t); if (t >= 599) clearInterval(live); }, 1000); } }, 520); // then it keeps time, like a live recording
+    els = els.filter(function(el){ return el !== cue; });
   }
   var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (!e.isIntersecting) return; io.unobserve(e.target);
     if (e.target.classList.contains("lv-wave")) e.target.classList.add("lv-on"); else setTimeout(function(){ play(e.target); }, 500); }); }, { threshold: 0.6 });
