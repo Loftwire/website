@@ -55,6 +55,25 @@ a{color:inherit}a:hover{opacity:0.85}
 .lw .photo{filter:grayscale(1) contrast(1.12) brightness(0.95)}
 .lw .tint{position:absolute;inset:0;background:#2C5A8A;mix-blend-mode:color;opacity:.32}
 @media (max-width:900px){.lw .split,.lw .step{grid-template-columns:minmax(0,1fr)}.lw .sidebar{display:none !important}.lw .hide-m{display:none !important}.lw .tbl-row{grid-template-columns:76px minmax(0,1fr) 56px}.lw .nav-links{display:none !important}.lw .frame-body{grid-template-columns:minmax(0,1fr) !important}.lw .float{position:relative !important;right:auto !important;bottom:auto !important;margin:16px auto 0;width:auto !important}}
+
+/* Dec 23: motion. The hero plays once: a tester's cursor reads, finds "Connect a data source", hesitates; the finding
+   lands and the quote types out as it was said. The closing glow breathes. Nothing moves with reduced motion, and
+   without the script everything shows in its final state. */
+@media (prefers-reduced-motion:no-preference){
+.breathe{animation:lwBreathe 7s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes lwBreathe{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+.hm-go .hm-dot{animation:lwDot 1.6s ease-in-out infinite}
+@keyframes lwDot{0%,100%{opacity:1}50%{opacity:.25}}
+.hm-go .hm-cursor{animation:lwCursor 4.4s cubic-bezier(.45,.05,.35,1) .5s both}
+@keyframes lwCursor{0%{transform:translate(400px,-200px)}22%{transform:translate(300px,-150px)}38%{transform:translate(140px,-165px)}56%{transform:translate(-40px,-42px)}64%{transform:translate(-22px,-50px)}72%{transform:translate(-52px,-36px)}82%{transform:translate(-30px,-46px)}100%{transform:translate(0,0)}}
+.hm-go .hm-target{animation:lwTarget 1.2s ease-out 3.1s 2 both}
+@keyframes lwTarget{0%{box-shadow:0 0 0 0 rgba(195,47,39,.45)}100%{box-shadow:0 0 0 12px rgba(195,47,39,0)}}
+.hm-go .hm-card{animation:lwCard .7s cubic-bezier(.2,.8,.2,1) 4.9s both}
+@keyframes lwCard{0%{opacity:0;transform:translateY(18px)}100%{opacity:1;transform:none}}
+.hm-go .hm-late{animation:lwLate .6s ease-out 7.1s both}
+@keyframes lwLate{0%{opacity:0}100%{opacity:1}}
+.hm-quote .caret{display:inline-block;width:1px;height:1em;margin-left:2px;vertical-align:-2px;background:currentColor;animation:lwDot .9s steps(1) infinite}
+}
 </style>
 <div class="lw night" data-theme="dark">
 <script>(function(){try{var t=localStorage.getItem("lw-theme");if(t)document.currentScript.parentNode.setAttribute("data-theme",t);}catch(e){}})();</script>
@@ -75,19 +94,19 @@ a{color:inherit}a:hover{opacity:0.85}
 </div>
 <div style="position: relative; margin-top: 64px">
 <div aria-hidden="true" style="position: absolute; inset: -60px -40px; background: radial-gradient(ellipse 50% 60% at 50% 40%, var(--glow), transparent 70%); pointer-events: none"></div>
-<div class="card" style="position: relative; overflow: hidden; box-shadow: var(--shadow); border-color: var(--line2)">
-<div style="display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel2)"><span style="display: flex; gap: 6px"><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i></span><span style="display: inline-flex; align-items: center; gap: 8px; margin-left: auto; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line2)"><i style="width: 7px; height: 7px; border-radius: 4px; background: var(--accent); display: inline-block"></i><span class="mono" style="font-size: 11px; color: var(--muted)">Recording · Tester 3</span></span></div>
+<div class="card hm" style="position: relative; overflow: hidden; box-shadow: var(--shadow); border-color: var(--line2)">
+<div style="display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel2)"><span style="display: flex; gap: 6px"><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i><i style="width: 10px; height: 10px; border-radius: 5px; background: var(--line2); display: inline-block"></i></span><span style="display: inline-flex; align-items: center; gap: 8px; margin-left: auto; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--line2)"><i class="hm-dot" style="width: 7px; height: 7px; border-radius: 4px; background: var(--accent); display: inline-block"></i><span class="mono" style="font-size: 11px; color: var(--muted)">Recording · Tester 3</span></span></div>
 <div aria-hidden="true" style="display: grid; grid-template-columns: 22% minmax(0, 1fr); height: 380px">
 <div style="border-right: 1px solid var(--line); padding: 24px 18px; display: flex; flex-direction: column; gap: 12px; background: var(--panel2)"><i style="height: 8px; width: 70%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 8px; width: 55%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 8px; width: 80%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 8px; width: 45%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 8px; width: 60%; border-radius: 4px; background: var(--line2); display: block"></i></div>
-<div style="position: relative; padding: 36px 40px; display: flex; flex-direction: column; gap: 14px"><i style="height: 16px; width: 38%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 9px; width: 88%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 72%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 80%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 64%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 76%; border-radius: 4px; background: var(--line); display: block"></i><span style="align-self: flex-start; margin-top: 10px; font-size: 14px; padding: 10px 14px; border: 1.5px dashed var(--accent); border-radius: 6px; color: var(--muted)">Connect a data source</span>
-<svg width="22" height="26" viewBox="0 0 22 26" style="position: absolute; left: 230px; top: 262px"><path d="M2 2 L2 21 L7 16 L11 24 L14 22.5 L10 15 L17 15 Z" fill="var(--text)" stroke="var(--bg)" stroke-width="1.5" stroke-linejoin="round"></path></svg></div>
+<div style="position: relative; padding: 36px 40px; display: flex; flex-direction: column; gap: 14px"><i style="height: 16px; width: 38%; border-radius: 4px; background: var(--line2); display: block"></i><i style="height: 9px; width: 88%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 72%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 80%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 64%; border-radius: 4px; background: var(--line); display: block"></i><i style="height: 9px; width: 76%; border-radius: 4px; background: var(--line); display: block"></i><span class="hm-target" style="align-self: flex-start; margin-top: 10px; font-size: 14px; padding: 10px 14px; border: 1.5px dashed var(--accent); border-radius: 6px; color: var(--muted)">Connect a data source</span>
+<svg class="hm-cursor" width="22" height="26" viewBox="0 0 22 26" style="position: absolute; left: 230px; top: 262px"><path d="M2 2 L2 21 L7 16 L11 24 L14 22.5 L10 15 L17 15 Z" fill="var(--text)" stroke="var(--bg)" stroke-width="1.5" stroke-linejoin="round"></path></svg></div>
 </div></div>
-<div class="card float" style="position: absolute; right: -28px; bottom: -44px; width: 400px; padding: 20px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow); border-color: var(--line2)">
+<div class="card float hm-card" style="position: absolute; right: -28px; bottom: -44px; width: 400px; padding: 20px; display: flex; flex-direction: column; gap: 12px; box-shadow: var(--shadow); border-color: var(--line2)">
 <span class="mono" style="font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--accentText)">Finding · linked to 0:48</span>
 <div style="font-size: 18px; font-weight: 500; letter-spacing: -0.01em; line-height: 1.3">Testers can’t find where to connect their data</div>
-<div style="font-size: 15px; line-height: 1.45; color: var(--body)">“Where do I actually plug my data in?”</div>
-<div style="font-size: 13px; line-height: 1.5; color: var(--muted); padding-top: 10px; border-top: 1px solid var(--line)"><span style="color: var(--text)">Suggested fix:</span> move “Connect a data source” first and open it by default.</div>
-<div class="mono" style="font-size: 11px; color: var(--accentText)">→ Slack · report page · your coding agent</div>
+<div class="hm-quote" style="font-size: 15px; line-height: 1.45; color: var(--body)">“Where do I actually plug my data in?”</div>
+<div class="hm-late" style="font-size: 13px; line-height: 1.5; color: var(--muted); padding-top: 10px; border-top: 1px solid var(--line)"><span style="color: var(--text)">Suggested fix:</span> move “Connect a data source” first and open it by default.</div>
+<div class="mono hm-late" style="font-size: 11px; color: var(--accentText)">→ Slack · report page · your coding agent</div>
 </div></div>
 <p class="credit">Behind: Transmitting valves, Marconi station, Carnarvon, Wales, 1921 · Radio News, in H. S. Williams, Practical Radio (1922)</p>
 </div></section>
@@ -134,7 +153,7 @@ a{color:inherit}a:hover{opacity:0.85}
 <div class="card" style="padding: 32px; display: flex; flex-direction: column; gap: 16px; border-top: 3px solid var(--accent)"><span class="label">Self-serve</span><h3 style="margin: 0; font-size: 30px; font-weight: 500; letter-spacing: -0.03em">Run it yourself</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--body)">Set up a study in minutes, send the preview link to your own testers and get findings in Slack, on a report page and in your coding agent.</p><div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 8px"><a href="/signup" class="btn btn-primary">Get started</a><a href="/pricing" class="btn btn-ghost">See pricing</a></div></div>
 <div class="card" style="padding: 32px; display: flex; flex-direction: column; gap: 16px; background: transparent"><span class="label">White-glove</span><h3 style="margin: 0; font-size: 30px; font-weight: 500; letter-spacing: -0.03em">We run it for you</h3><p style="margin: 0; font-size: 16px; line-height: 1.6; color: var(--body)">Our team designs the study, recruits testers who match your users, runs the sessions and turns what we hear into priorities. We also run technical evaluations and code audits.</p><div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 8px"><a href="/contact" class="btn btn-ghost">Book a demo</a></div></div>
 </div></div></section>
-<section  style="position: relative; overflow: hidden; border-top: 1px solid var(--line)"><div aria-hidden="true" class="patent" style="position: absolute; top: 40px; bottom: 40px; right: max(24px, calc((100% - 1152px) / 2)); width: 300px; background: var(--text); opacity: 0.22"></div><p class="credit">Behind: B. F. S. Baden-Powell, patent GB 17,683, 23 Sept. 1895, Figs. 1 and 2</p><div aria-hidden="true" style="position: absolute; inset: 0; background: radial-gradient(ellipse 50% 70% at 50% 100%, var(--glow), transparent 70%)"></div>
+<section  style="position: relative; overflow: hidden; border-top: 1px solid var(--line)"><div aria-hidden="true" class="patent" style="position: absolute; top: 40px; bottom: 40px; right: max(24px, calc((100% - 1152px) / 2)); width: 300px; background: var(--text); opacity: 0.22"></div><p class="credit">Behind: B. F. S. Baden-Powell, patent GB 17,683, 23 Sept. 1895, Figs. 1 and 2</p><div aria-hidden="true" class="breathe" style="position: absolute; inset: 0; background: radial-gradient(ellipse 50% 70% at 50% 100%, var(--glow), transparent 70%)"></div>
 <div class="wrap" style="position: relative; padding-top: 160px; padding-bottom: 160px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px">
 <h2 class="h2" style="font-size: clamp(2.4rem, 5vw, 4rem); max-width: 16ch">Send your next preview link to real people.</h2>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px"><a href="/signup" class="btn btn-primary">Get started</a><a href="/contact" class="btn btn-ghost">Book a demo</a></div>
@@ -172,5 +191,20 @@ a{color:inherit}a:hover{opacity:0.85}
 })();
 </script>
 <style>@media (max-width:900px){.lw .split-2{grid-template-columns:minmax(0,1fr) !important}.lw .split > *{justify-self:start !important}}</style>
+<script>
+/* Dec 23: start the hero's one-time motion and type the tester's quote (skipped with reduced motion). */
+(function(){
+  if (!window.matchMedia || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var hm = document.querySelector(".hm"), q = document.querySelector(".hm-quote");
+  if (!hm || !q) return;
+  var root = hm.parentNode, full = q.textContent;
+  q.setAttribute("aria-label", full);
+  root.classList.add("hm-go");
+  q.textContent = ""; var caret = document.createElement("span"); caret.className = "caret"; caret.setAttribute("aria-hidden", "true");
+  var out = document.createElement("span"); out.setAttribute("aria-hidden", "true"); q.appendChild(out); q.appendChild(caret);
+  var n = 0;
+  setTimeout(function tick(){ out.textContent = full.slice(0, ++n); if (n < full.length) setTimeout(tick, full.charAt(n - 1) === " " ? 70 : 38 + Math.random() * 40); else setTimeout(function(){ caret.remove(); }, 1200); }, 5500);
+})();
+</script>
 </body>
 </html>
