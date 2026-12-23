@@ -26,7 +26,8 @@ If a `loftwire` MCP server is connected, its tools are read-only: `get_study_sum
 ## Brand
 
 - **Colours:** Ink `#0A1520` (text, marks, header ribbon), Signal `#C32F27` (accents, the right half of the split frame; use Signal deep `#B22B24` for small red text), Frost `#EEF2F6` (marks and headings on Ink), Slate `#566375` (secondary text, labels), Body `#3A4656` (long-form text), Rule `#D3DAE2`, Hairline `#E6EAEF`, Mist `#C2CBD6` and Haze `#8A97A8` (text on Ink). The pages define these (plus a few supporting greys and status colours) as CSS variables; reuse those rather than introducing new colours, and never the retired orange `#E2582A`/`#F47B28`, navy `#0F1E33`/`#13213B` or warm paper `#F5F3EE`.
-- **Type:** Space Grotesk (400/500/600) for headings and body; JetBrains Mono for labels, nav, captions, data and code. Both from Google Fonts, already linked in each page.
+- **Type (Dec 23):** Space Grotesk (400/500/600) for headings (h1–h3, `.h2`), the wordmark (`.wm`) and big figures (`.big`); Geist (400/500/600) for body text, buttons and links; JetBrains Mono for labels, mono nav, captions, data and code. All three from Google Fonts, already linked in each page.
+- **Motion (Dec 23):** quiet and one-time. Card text arrives as if live (`data-live="type"`, `"stream"`, `"after"` in index.html), the hero's recording clock runs to the finding's moment, the closing glow breathes (`.breathe`). No moving cursors. Everything respects reduced motion and shows in its final state without the script.
 - **Style:** v21 (Dec 9): ink and white, mono nav, 2 px corners on buttons, 1 px rules, mono section labels, archival photos with "Behind:" or "Above:" credits. Keep new sections consistent with what's on the page.
 - **Marks:** reuse the existing SVG paths for the split frame and the Spar; never redraw, recolour, stretch or add effects to them. No microphones, sound waves, brains, sparkles or other generic AI imagery.
 
